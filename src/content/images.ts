@@ -119,7 +119,7 @@ export const images = {
     "Madurai Meenakshi temple 2 · Kumar Appaiah · Wikimedia Commons",
     "50% 30%",
   ),
-  /** Donation slide — a decorated cow, for Go Dhaanam and the seva of giving. */
+  /** Donation slide — a decorated cow, for Go Seva and the seva of giving. */
   gomata: make(
     "Mysore, painted cow (9902663093).jpg",
     "A cow decorated with colour and flowers for the Sankranti festival in Mysore",
@@ -136,31 +136,31 @@ export const images = {
     "50% 50%",
   ),
   /** Gurukulam slide — a guru teaching students. */
-  gurukulam: make(["/images/gallery/paramarth.png", "Parmarth4.jpg"], "A guru teaching students in a gurukul", "गुरु", "Avighna Trust website", "50% 50%"),
+  gurukulam: make(["/images/gallery/paramarth.png", "Parmarth4.jpg"], "A guru teaching students in a gurukul", "गुरु", "Avighna Trust website", "50% 20%"),
   /** Library (Granthālayam) — the reading room. */
   library: make(["/images/library/library.jpg"], "Readers browsing the shelves of a bright library", "ग्रन्थ", "Avighna Trust website", "50% 50%"),
   /** Senior Living (Vṛddhāśrama) — the elders' family. */
-  seniorLiving: make(["/images/senior-living/senior-living.jpg"], "Smiling elders together — Senior Living", "वृद्ध", "Avighna Trust website", "50% 35%"),
+  seniorLiving: make(["/images/senior-living/senior-living.jpg"], "Smiling elders together — Senior Living", "वृद्ध", "Avighna Trust website", "50% 15%"),
   /** Senior Living section on the home page — a real photograph of the elders. */
-  seniorLivingHome: make(["/images/senior-living/senior-living.jpg"], "Smiling elders together — Senior Living", "वृद्ध", "Avighna Trust website", "45% 40%"),
+  seniorLivingHome: make(["/images/senior-living/senior-living.jpg"], "Smiling elders together — Senior Living", "वृद्ध", "Avighna Trust website", "50% 15%"),
   /** Contact page. */
-  contactUs: make(["/images/contact/contact-us.jpg"], "A friendly member of the Trust office, ready to help", "सम्पर्कः", "Avighna Trust website", "50% 30%"),
+  contactUs: make(["/images/contact/contact-us.jpg"], "Illustrative photograph representing office assistance", "सम्पर्कः", "Avighna Trust website", "50% 15%"),
 
   /* ───────── Donation cards (home page) — a picture for every dhaanam.
    * A file you put at /public/images/donation/<name>.jpg is used first; the illustration beside it is the fallback. ───────── */
-  donVidya: make(["/images/donation/vidyadanam.jpg"], "Students studying together — Vidya Dhaanam", "विद्या", "Avighna Trust website", "50% 50%"),
-  donAnna: make(["/images/donation/annadanam.jpg"], "Devotees being served a sattvic meal — Anna Dhaanam", "अन्न", "Avighna Trust website", "50% 50%"),
-  donGo: make(["/images/donation/go-danam.jpg"], "Villagers feeding fresh fodder to cows — Go Dhaanam", "गो", "Avighna Trust website", "50% 45%"),
+  donVidya: make(["/testimonials/images/vidya-dhaanam-2026-06-03-01.jpg"], "Vidya Danam donation activity", "विद्या", "Avighna Trust event gallery", "50% 15%"),
+  donAnna: make(["/testimonials/images/anna-dhaanam-01-provision-bags-ready.jpeg"], "Provision bags prepared for Anna Danam distribution", "अन्न", "Avighna Trust event gallery", "50% 50%"),
+  donGo: make(["/testimonials/images/go-dhaanam-2026-09-03.jpg"], "Cattle care during a Go Seva activity", "गो", "Avighna Trust event gallery", "50% 35%"),
   donVeda: make(["/images/donation/veda-rakshanam.jpg"], "The Vedas and the sacred syllable Om — Veda Rakshanam", "वेद", "Avighna Trust website", "50% 50%"),
-  donDeva: make(["/images/donation/deva-danam.jpg"], "A golden temple gateway with an offering hand — Deva Dhaanam", "देव", "Avighna Trust website", "50% 45%"),
-  donArogya: make(["/images/donation/arogyadanam.jpg"], "A doctor examining a child at a free health camp — Arogya Dhaanam", "आरोग्य", "Avighna Trust website", "50% 50%"),
-  donVriddha: make(["/images/donation/vriddhashrama.jpg", "/images/donation/vriddhashrama.svg"], "Elders resting under a banyan tree — Vriddhashrama Dhaanam", "वृद्ध", "Illustration · Avighna Trust website", "50% 50%"),
+  donDeva: make(["/images/donation/deva-danam.jpg"], "A golden temple gateway with an offering hand — Deva Danam", "देव", "Avighna Trust website", "50% 45%"),
+  donArogya: make(["/testimonials/images/arogya-dhaanam-2026-08-07-01.jpg"], "Arogya Danam support activity", "आरोग्य", "Avighna Trust event gallery", "50% 15%"),
+  donVriddha: make(["/images/donation/vriddhashrama.svg"], "Illustration representing care for senior citizens", "वृद्ध", "Illustration · Avighna Trust website", "50% 50%"),
 
   /* ───────── Gallery categories (home page) — add your own at /public/images/gallery/<name>.jpg and it is used first ───────── */
-  galCampus: make(["/images/gallery/paramarth.png", "Parmarth4.jpg"], "Campus life — students seated with their Guru at the Pathashala", "गुरुकुल", "Avighna Trust website", "50% 45%"),
-  galTemple: make(["/images/gallery/temple-goshala.jpg"], "The goshala — cows in the care of the Trust", "गो", "Avighna Trust website", "50% 45%"),
-  galClass: make(["/images/donation/vidyadanam.jpg", "/images/library/library.jpg"], "Classroom learning — students studying together", "कक्षा", "Avighna Trust website", "50% 50%"),
-  galYoga: make(["/images/hero/gurukulam-desktop.jpg"], "Yoga and meditation sessions", "योग", "Avighna Trust website", "50% 60%"),
+  galCampus: make(["/images/gallery/paramarth.png", "Parmarth4.jpg"], "Illustrative photograph of traditional gurukul education", "गुरुकुल", "Avighna Trust website", "50% 45%"),
+  galTemple: make(["/images/gallery/temple-goshala.jpg"], "Illustrative photograph of cows in a goshala", "गो", "Avighna Trust website", "50% 45%"),
+  galClass: make(["/images/donation/vidyadanam.jpg", "/images/library/library.jpg"], "Classroom learning — students studying together", "कक्षा", "Avighna Trust website", "50% 20%"),
+  galYoga: make(["/images/hero/gurukulam-desktop.jpg"], "Yoga and meditation sessions", "योग", "Avighna Trust website", "50% 20%"),
   galChant: make(["/images/donation/veda-rakshanam.jpg", "Vedic students chanting.jpg"], "Vedic teaching", "वेद", "Avighna Trust website", "50% 50%"),
   galRitual: make(["Yajna1.jpg", "/images/donation/deva-danam.jpg"], "Homams and pujas", "यज्ञ", "Avighna Trust website", "50% 50%"),
   galTour: make(["/images/library/library.jpg", "/images/gallery/paramarth.png"], "A virtual tour of the campus", "दर्शन", "Avighna Trust website", "50% 50%"),
@@ -206,12 +206,12 @@ export type ImageKey = keyof typeof images;
 export const imageCaptions: Partial<Record<ImageKey, string>> = {
   ganeshaStatue: "A stone statue of Lord Ganesha, remover of obstacles, in a temple — the guiding spirit of Avighna.",
   ganeshaMedieval: "A carved 13th-century statue of Lord Ganesha, from the long tradition of Ganesha worship.",
-  ganeshaMiniature: "A Indian Basohli miniature painting (c. 1730) of Lord Ganesha in classical Indian court-art style.",
+  ganeshaMiniature: "An Indian Basohli miniature painting (c. 1730) of Lord Ganesha in classical Indian court-art style.",
   yajna: "Priests chanting Vedic mantras around the sacred fire during a yajña.",
   dravidaTemple: "The towering gopuram of the Meenakshi Amman Temple, Madurai — a landmark of Dravida temple architecture.",
   keralaTemple: "Padmanabhaswamy Temple in Thiruvananthapuram, Kerala, one of the great temples of the South.",
-  library: "Readers among the shelves of the library — the reading room of our Granthālayam.",
-  seniorLiving: "Elders of the Trust’s family, together — a life of dignity, reflection and purpose.",
+  library: "Illustrative photograph of a library reading room.",
+  seniorLiving: "Illustrative photograph representing senior living and companionship.",
   gomata: "A cow decorated with colour and flowers — Gomata, whose care is one of the Trust’s sevas of giving.",
   palmLeaf: "A 16th-century Vedic palm-leaf manuscript from Kerala — the kind of text our Granthālayam preserves.",
   gurukulam: "A guru teaching his students in the Indian gurukul, the Guru–Śiṣya Paramparā we carry forward.",
@@ -239,7 +239,7 @@ export const heroImages = {
   story: hero("story", "ॐ", "A meditating figure at the heart of a luminous mandala"),
   ritual: hero("ritual", "यज्ञ", "A devotee making an offering before a temple being built"),
   pilgrimage: hero("pilgrimage", "तीर्थ", "Pilgrims walking towards a golden temple gateway", "50% 40%"),
-  donation: hero("donation", "दान", "Trust volunteers handing out Avighna Foundation provision bags — Anna Dhaanam", "50% 40%"),
+  donation: hero("donation", "दान", "Trust volunteers handing out Avighna Foundation provision bags — Anna Danam", "50% 40%"),
   gurukulam: hero("gurukulam", "गुरु", "Students seated in a circle for study and meditation"),
   knowledge: hero("knowledge", "ग्रन्थ", "Readers among the shelves of a library"),
 } satisfies Record<string, HeroSlideImage>;

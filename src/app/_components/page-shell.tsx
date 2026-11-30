@@ -225,7 +225,10 @@ export function PageShell({ page, parents = [] }: { page: Page; parents?: { labe
     <>
       <SiteHeader activePath={page.path} />
       <main id="main">
-        <section className={styles.hero}>
+        <section
+  className={styles.hero}
+  data-donation={page.path.startsWith("/donation/") ? "true" : undefined}
+>
           <div className={styles.heroImg} aria-hidden="true">
             <Photo name={page.image} width={1800} alt="" priority />
           </div>

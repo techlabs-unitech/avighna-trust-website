@@ -177,7 +177,7 @@ export function PlannedTripForm() {
   return (
     <div ref={top} className={styles.flow}>
       <ol aria-label="Progress" className={styles.steps}>
-        {(["Your details", "Review", "Confirmed"] as const).map((label, i) => {
+        {(["Your details", "Review", "Submitted"] as const).map((label, i) => {
           const n = step === "form" ? 0 : step === "review" ? 1 : 2;
           return (
             <li aria-current={i === n ? "step" : undefined} data-done={i < n || undefined} data-on={i === n || undefined} key={label}>
@@ -197,14 +197,14 @@ export function PlannedTripForm() {
             <div><dt>Phone</dt><dd>{payload.phone}</dd></div>
             <div><dt>Email</dt><dd>{payload.email}</dd></div>
             <div className={styles.wide}><dt>Address</dt><dd>{payload.address}</dd></div>
-            <div><dt>Age</dt><dd>{payload.age}</dd></div>
+            <div><dt>Age of the main traveller</dt><dd>{payload.age}</dd></div>
             <div><dt>Gender</dt><dd>{payload.gender}</dd></div>
-            <div><dt>Number of elders</dt><dd>{payload.elders}</dd></div>
-            <div><dt>Number of kids</dt><dd>{payload.kids}</dd></div>
+            <div><dt>Number of senior citizens</dt><dd>{payload.elders}</dd></div>
+            <div><dt>Number of children</dt><dd>{payload.kids}</dd></div>
             <div><dt>Number of days</dt><dd>{payload.days}</dd></div>
-            <div className={styles.wide}><dt>Travelling places</dt><dd>{payload.places.join(", ")}</dd></div>
-            <div><dt>Travel guide needed</dt><dd>{payload.travelGuide}</dd></div>
-            <div><dt>Travel mode</dt><dd>{payload.travelMode}</dd></div>
+            <div className={styles.wide}><dt>Places you wish to visit</dt><dd>{payload.places.join(", ")}</dd></div>
+            <div><dt>Travel guide required</dt><dd>{payload.travelGuide}</dd></div>
+            <div><dt>Preferred mode of travel</dt><dd>{payload.travelMode}</dd></div>
             <div><dt>Type of darshan</dt><dd>{payload.darshanType}</dd></div>
           </dl>
           <div className={styles.actions}>
@@ -225,7 +225,7 @@ export function PlannedTripForm() {
 
       {step === "done" && payload && (
         <section aria-labelledby="done-title" className={styles.done}>
-          <h3 id="done-title">Your trip request is confirmed</h3>
+          <h3 id="done-title">Your trip request has been submitted</h3>
           <p className={styles.ref}>
             Reference number <strong>{reference}</strong>
           </p>
@@ -237,7 +237,7 @@ export function PlannedTripForm() {
               Download PDF
             </button>
             <button className={styles.ghost} onClick={startOver} type="button">
-              Plan another trip
+              Submit another trip request
             </button>
           </div>
           {pdfNote && (
@@ -284,10 +284,10 @@ export function PlannedTripForm() {
       </fieldset>
 
       <fieldset className={styles.group}>
-        <legend>Who is travelling</legend>
+        <legend>Traveller details</legend>
         <div className={styles.grid4}>
           <label className={styles.field}>
-            <span>Age</span>
+            <span>Age of the main traveller</span>
             <input inputMode="numeric" max={120} min={1} name="age" required type="number" />
             {err("age")}
           </label>
@@ -306,12 +306,12 @@ export function PlannedTripForm() {
             {err("gender")}
           </label>
           <label className={styles.field}>
-            <span>Number of elders</span>
+            <span>Number of senior citizens</span>
             <input defaultValue={0} inputMode="numeric" max={100} min={0} name="elders" required type="number" />
             {err("elders")}
           </label>
           <label className={styles.field}>
-            <span>Number of kids</span>
+            <span>Number of children</span>
             <input defaultValue={0} inputMode="numeric" max={100} min={0} name="kids" required type="number" />
             {err("kids")}
           </label>
@@ -327,7 +327,7 @@ export function PlannedTripForm() {
 
       <fieldset className={styles.group}>
         <legend>
-          Travelling places <small>(choose one or more)</small>
+          Places you wish to visit <small>(choose one or more)</small>
         </legend>
         {err("places")}
         <div className={styles.regions}>
@@ -351,7 +351,7 @@ export function PlannedTripForm() {
         <legend>Travel preferences</legend>
         <div className={styles.prefs}>
           <div className={styles.pref}>
-            <p>Travel guide needed?</p>
+            <p>Travel guide required?</p>
             {radios("travelGuide", tripGuide)}
             {err("travelGuide")}
           </div>
@@ -361,7 +361,7 @@ export function PlannedTripForm() {
             {err("darshanType")}
           </div>
           <div className={`${styles.pref} ${styles.prefWide}`}>
-            <p>Travel mode</p>
+            <p>Preferred mode of travel</p>
             {radios("travelMode", tripModes)}
             {err("travelMode")}
           </div>

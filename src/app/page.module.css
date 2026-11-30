@@ -527,3 +527,10 @@
 @media (prefers-reduced-motion: reduce) {
   .know, .knowImg img { transition: none; }
 }
+
+
+/* Improve homepage photograph alignment */
+.mosaicItem img,
+.knowImg img {
+  object-position: 50% 15%;
+}

@@ -2,16 +2,16 @@
  * Gallery categories — no server-only imports, so both the server (reads captions.json) and the
  * browser (draws the filter chips) can use this file.
  *
- * The donation categories come first and match the seven ways of giving (Dhaanam); the others follow.
+ * The donation categories come first and match the seven ways of giving (Danam); the others follow.
  */
 export const DONATION_CATEGORIES = [
-  "Vidya Dhaanam",
-  "Anna Dhaanam",
-  "Go Dhaanam",
+  "Vidya Danam",
+  "Anna Danam",
+  "Go Seva",
   "Veda Rakshanam",
-  "Deva Dhaanam",
-  "Arogya Dhaanam",
-  "Vriddhashrama Dhaanam",
+  "Deva Danam",
+  "Arogya Danam",
+  "Vriddhashrama Danam",
 ] as const;
 
 export const ACTIVITY_CATEGORIES = [
@@ -29,40 +29,40 @@ export const GALLERY_CATEGORIES = [...DONATION_CATEGORIES, ...ACTIVITY_CATEGORIE
 
 /** A short write-up for each category, shown above its pictures on the Gallery page. */
 export const CATEGORY_INFO: Record<string, { sa: string; blurb: string }> = {
-  "Vidya Dhaanam": {
+  "Vidya Danam": {
     sa: "विद्यादानम्",
     blurb:
-      "Vidya Dhaanam is the gift of learning. It stands behind a student’s education — from tuition and books to the tools a learner needs, such as a laptop. These pictures show learners and well-wishers at the moment that gift is handed over.",
+      "Vidya Danam is the gift of learning. It stands behind a student’s education — from tuition and books to the tools a learner needs, such as a laptop. These pictures show learners and well-wishers at the moment that gift is handed over.",
   },
-  "Anna Dhaanam": {
+  "Anna Danam": {
     sa: "अन्नदानम्",
     blurb:
-      "Anna Dhaanam is the gift of food, offered with respect to everyone who comes. Here are provision bags being packed, carried and handed over, and the volunteers whose hands make the seva possible.",
+      "Anna Danam is the gift of food, offered with respect to everyone who comes. Here are provision bags being packed, carried and handed over, and the volunteers whose hands make the seva possible.",
   },
-  "Go Dhaanam": {
+  "Go Seva": {
     sa: "गोदानम्",
     blurb:
-      "Go Dhaanam is the care of Gomata, the cow. These pictures show cows being fed and looked after, with fresh fodder and gentle hands, in the goshala that is part of the life of the Trust.",
+      "Go Seva is the care of Gomata, the cow. These pictures show cows being fed and looked after, with fresh fodder and gentle hands, in the goshala that is part of the life of the Trust.",
   },
   "Veda Rakshanam": {
     sa: "वेदरक्षणम्",
     blurb:
       "Veda Rakshanam is the protection of the Vedas — supporting the Gurus, the students and the oral tradition that has carried this wisdom, voice to voice, for thousands of years.",
   },
-  "Deva Dhaanam": {
+  "Deva Danam": {
     sa: "देवदानम्",
     blurb:
-      "Deva Dhaanam is the offering made to the temple: the daily worship, the festivals, and the raising of temples that were lost or ruined, so that worship can begin there again.",
+      "Deva Danam is the offering made to the temple: the daily worship, the festivals, and the raising of temples that were lost or ruined, so that worship can begin there again.",
   },
-  "Arogya Dhaanam": {
+  "Arogya Danam": {
     sa: "आरोग्यदानम्",
     blurb:
-      "Arogya Dhaanam is the gift of health. These pictures show the Trust standing beside people in need of medical help — with care, with dignity, and with the support of its volunteers.",
+      "Arogya Danam is the gift of health. These pictures show the Trust standing beside people in need of medical help — with care, with dignity, and with the support of its volunteers.",
   },
-  "Vriddhashrama Dhaanam": {
+  "Vriddhashrama Danam": {
     sa: "वृद्धाश्रमदानम्",
     blurb:
-      "Vriddhashrama Dhaanam gives shelter to our elders, so that later life can be lived with dignity, reflection and the company of a spiritual family.",
+      "Vriddhashrama Danam gives shelter to our elders, so that later life can be lived with dignity, reflection and the company of a spiritual family.",
   },
   "Campus Life": {
     sa: "गुरुकुलम्",

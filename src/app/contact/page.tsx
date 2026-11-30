@@ -17,16 +17,16 @@ export default function ContactPage() {
     <ContentPage
       activePath="/contact"
       eyebrow="Contact · सम्पर्कः"
-      title={<>Begin with a <em>conversation.</em></>}
+      title={<>Begin with a <em>conversation</em></>}
       description="Write to the Trust office about rituals, pilgrimages, giving, the Pathashala, Vṛddhāśrama or volunteering. Visitors are welcome during office hours."
     >
-      <PageSection eyebrow="Enquiries & visits" title={<>Office hours & enquiries.</>}>
+      <PageSection eyebrow="Enquiries & visits" title={<>Office hours & enquiries</>}>
         <p>
-          Please use the form below and the Trust office will respond. Our postal address, phone numbers, email and map will be shown here.
+          Write to the Trust office using the enquiry form below.
         </p>
         <InfoGrid
           items={[
-            { title: "Office", description: "Monday – Saturday, 9:00 AM – 5:30 PM." },
+            { title: "Office", description: "Monday – Saturday, 9:00 am – 5:30 pm." },
             { title: "Admission enquiry", description: "Ask about the Vedavāṇī Pāṭhaśālā using the admission form further down this page." },
             { title: "Volunteer registration", description: "Offer your time through the Volunteers page.", note: "Volunteers" },
           ]}
@@ -34,7 +34,7 @@ export default function ContactPage() {
         <h3 style={{ marginTop: "2rem", marginBottom: "1rem" }}>Send an enquiry</h3>
         <SubmissionForm type="contact" />
       </PageSection>
-      <PageSection eyebrow="Pāṭhaśālā" title={<>Admission enquiry.</>}>
+      <PageSection eyebrow="Pāṭhaśālā" title={<>Admission enquiry</>}>
         <p>
           Tell us about the student and what you would like to know about admission to the Vedavāṇī Pāṭhaśālā.
         </p>

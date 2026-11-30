@@ -95,3 +95,20 @@
   .bg { transition: none; }
   .bg[data-active] .photo, .copy { animation: none; }
 }
+
+
+/* Prevent excessive banner image cropping */
+.bg[data-active] .photo {
+  animation: none;
+  transform: none;
+}
+
+.photo {
+  object-position: var(--focus-d, 50% 15%);
+}
+
+@media (max-width: 720px) {
+  .photo {
+    object-position: var(--focus-m, 50% 15%);
+  }
+}

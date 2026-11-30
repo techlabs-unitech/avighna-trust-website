@@ -38,14 +38,14 @@ export const pilgrimageDirections: PilgrimageDirection[] = [
         title: "Kerala",
         sa: "केरळम्",
         text: "Guided pilgrimages to ancient temple centres and sacred sites across Kerala, exploring their origins, traditions and spiritual heritage.",
-        centres: ["Śrī Padmanābhaswāmī Temple, Thiruvananthapuram", "Guruvāyūr Śrī Kṛṣṇa Temple", "Śabarimala Śrī Dharmaśāstā Temple", "Vaikom Mahādeva Temple"],
+        centres: ["Śrī Padmanābhasvāmī Temple, Thiruvananthapuram", "Guruvāyūr Śrī Kṛṣṇa Temple", "Śabarimala Śrī Dharmaśāstā Temple", "Vaikom Mahādeva Temple"],
       },
       {
         slug: "dravida-desham",
         title: "Tamil Nadu",
         sa: "द्रविडदेशम्",
         text: "Explorations of ancient temples across Tamil Nadu and the Dravida region, focusing on sacred architecture and historical significance.",
-        centres: ["Mīnākṣī Amman Temple, Madurai", "Rāmanāthaswāmī Temple, Rameswaram", "Bṛhadīśvara Temple, Thanjavur", "Raṅganātha Temple, Śrīraṅgam"],
+        centres: ["Mīnākṣī Amman Temple, Madurai", "Rāmanāthasvāmī Temple, Rameswaram", "Bṛhadīśvara Temple, Thanjavur", "Raṅganātha Temple, Śrīraṅgam"],
       },
       {
         slug: "karnataka-rajyam",
@@ -236,7 +236,7 @@ export const pilgrimageDirections: PilgrimageDirection[] = [
         slug: "nepal",
         title: "Nepal",
         sa: "नेपालम्",
-        text: "The Himalayan kingdom of Paśupatinātha, Muktinātha and Janakpur.",
+        text: "The Himalayan land of Paśupatinātha, Muktinātha and Janakpur.",
         centres: ["Paśupatinātha Temple, Kathmandu", "Muktinātha", "Jānakī Mandir, Janakpur"],
       },
       {

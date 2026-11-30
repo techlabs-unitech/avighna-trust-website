@@ -28,3 +28,10 @@
   .nav { width: 38px; height: 38px; font-size: 1.6rem; }
 }
 @media (prefers-reduced-motion: reduce) { .dot, .nav { transition: none; } }
+
+
+/* Preserve complete carousel photographs */
+.slide img {
+  object-fit: contain;
+  object-position: center;
+}
