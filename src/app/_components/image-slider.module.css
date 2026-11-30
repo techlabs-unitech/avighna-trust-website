@@ -50,3 +50,11 @@
   .bg[data-active] .photo { animation: none; }
   .dotFill { animation: none; transform: none; }
 }
+
+
+/* Prevent unnecessary photograph zoom */
+.photo {
+  object-fit: contain;
+  object-position: center;
+  transform: none;
+}

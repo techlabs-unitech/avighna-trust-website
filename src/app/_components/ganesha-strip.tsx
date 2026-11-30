@@ -11,7 +11,7 @@ export const ganesha = Array.from({ length: COUNT }, (_, i) => {
   const src = `/images/ganesha/ganesha-${num}${ext}`;
   return {
     src,
-    alt: `Lord Ganesha — picture ${i + 1} of ${COUNT}`,
+    alt: "Devotional depiction of Lord Ganesha",
     sage: false,
   };
 }).filter((g) => existsSync(join(process.cwd(), "public", g.src)));
@@ -69,7 +69,7 @@ export const pictures = (() => {
  */
 export function GaneshaStrip() {
   return (
-    <section aria-label="Pictures of Lord Ganesha and revered Sages" className={styles.strip}>
+    <section aria-label="Devotional images of Lord Ganesha and revered spiritual teachers" className={styles.strip}>
       <div className={styles.viewport}>
         <div className={styles.track}>
           {[0, 1].map((copy) => (

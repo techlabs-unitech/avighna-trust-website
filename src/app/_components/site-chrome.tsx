@@ -64,10 +64,10 @@ export function SiteFooter() {
               </Link>
             </li>
             <li>
-              <Link href="/donation/annadanam">Anna Dhaanam</Link>
+              <Link href="/donation/annadanam">Anna Danam</Link>
             </li>
             <li>
-              <Link href="/donation/vidyadanam">Vidya Dhaanam</Link>
+              <Link href="/donation/vidyadanam">Vidya Danam</Link>
             </li>
             <li>
               <Link href="/volunteers">

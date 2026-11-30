@@ -87,13 +87,10 @@ const foundations = [
 
 /** Gallery categories (from the Trust's content sheet) — one same-sized tile each, with a related picture. */
 const galleryTiles: { name: string; image: ImageKey }[] = [
-  { name: "Campus Life", image: "galCampus" },
-  { name: "Temple & Goshala", image: "galTemple" },
-  { name: "Classroom Learning", image: "galClass" },
-  { name: "Yoga Sessions", image: "galYoga" },
-  { name: "Vedic Teaching", image: "galChant" },
-  { name: "Rituals (Homams & Pujas)", image: "galRitual" },
-  { name: "Virtual Campus Tours", image: "galTour" },
+  { name: "Anna Danam", image: "donAnna" },
+  { name: "Vidya Danam", image: "donVidya" },
+  { name: "Go Seva", image: "donGo" },
+  { name: "Arogya Danam", image: "donArogya" },
 ];
 
 /** The two parts of the Knowledge Centre, shown as cards on the home page. */
@@ -180,11 +177,11 @@ export default function Home() {
                   गुरुकुलम्
                 </span>
               </p>
-              <h2>The Home of Spiritual Knowledge and Vedas</h2>
+              <h2>The home of spiritual knowledge and the Vedas</h2>
               <OmDivider className={styles.dividerLeft} />
               <p className={styles.lede}>A residential gurukulam where students live with their Gurus in the ancient Guru–Shishya Parampara.</p>
               <Link className={styles.btn} href="/Indian-school">
-                Visit the Indian School
+                Visit the Pathashala
               </Link>
             </div>
           </div>
@@ -198,7 +195,7 @@ export default function Home() {
               <p className={styles.chip}>
                 <span>Senior Living</span>
                 <span className={styles.chipSa} lang="sa">
-                  वृद्धाश्रमम्
+                  वृद्धाश्रमः
                 </span>
               </p>
               <h2>A life of dignity, reflection and purpose</h2>
@@ -281,7 +278,7 @@ export default function Home() {
           </div>
         </section>
 
-        {/* ───────── Donation · Dhaanam ───────── */}
+        {/* ───────── Donation · Danam ───────── */}
         <section className={styles.dark} id="donation">
           <Mark />
           <Head en="Donation" sa="दानम्" title="To give is the highest offering" intro="Seven ways to give" light />
@@ -317,7 +314,7 @@ export default function Home() {
             <div>
               <strong>Office</strong>
               <span>Monday – Saturday</span>
-              <span>9:00 AM – 5:30 PM</span>
+              <span>9:00 am – 5:30 pm</span>
             </div>
           </div>
           <div className={styles.center}>

@@ -136,3 +136,15 @@ a.chip { text-decoration: none; }
   .catCount { margin-left: 0; }
 }
 @media (prefers-reduced-motion: reduce) { .more, .moreArrow { transition: none; } }
+
+
+/* Preserve gallery photographs */
+.stamp img {
+  object-fit: contain;
+  object-position: center;
+}
+
+.thumb img {
+  object-fit: cover;
+  object-position: 50% 15%;
+}

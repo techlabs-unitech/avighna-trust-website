@@ -224,3 +224,55 @@
   .pillarNum span { display: none; }
   .pillarBody::before { top: 22px; }
 }
+
+
+/* Improve feature photograph alignment */
+.featureArch img {
+  object-position: 50% 10%;
+}
+/* ===== Improved inner-page photograph alignment ===== */
+
+.heroImg img {
+  object-fit: cover;
+  object-position: center top !important;
+  transform: none;
+}
+
+/* Preserve complete photographs in content cards */
+.cardImg img {
+  object-fit: contain;
+  object-position: center !important;
+}
+
+/* Remove excessive zoom on hover */
+.cardLink:hover .cardImg > span {
+  transform: none;
+}
+
+/* Improve portrait alignment */
+.featureArch img {
+  object-position: center top;
+}
+
+/* Responsive photograph alignment */
+@media (max-width: 768px) {
+  .heroImg img {
+    object-position: center top !important;
+  }
+
+  .cardImg {
+    height: 210px;
+  }
+}
+/* Preserve donation event photographs */
+
+.hero[data-donation="true"] .heroImg img {
+  object-fit: contain;
+  object-position: right center !important;
+}
+
+@media (max-width: 768px) {
+  .hero[data-donation="true"] .heroImg img {
+    object-position: center top !important;
+  }
+}

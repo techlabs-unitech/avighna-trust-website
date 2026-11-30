@@ -37,7 +37,7 @@ export const menu: MenuItem[] = [
   {
     label: "Our Story",
     sa: "अस्माकं कथा",
-    saRoman: "Asmākaṁ Kathā",
+    saRoman: "Asmākaṃ Kathā",
     href: "/our-story",
     links: [
       { label: "Vision", sa: "दृष्टिः", href: "/our-story#vision" },
@@ -148,16 +148,16 @@ export const menu: MenuItem[] = [
   {
     label: "Donation",
     sa: "दानम्",
-    saRoman: "Dhaanam",
+    saRoman: "Danam",
     href: "/donation",
     links: [
-      { label: "Vidya Dhaanam", sa: "विद्यादानम्", href: "/donation/vidyadanam" },
-      { label: "Anna Dhaanam", sa: "अन्नदानम्", href: "/donation/annadanam" },
-      { label: "Go Dhaanam", sa: "गोदानम्", href: "/donation/go-danam" },
+      { label: "Vidya Danam", sa: "विद्यादानम्", href: "/donation/vidyadanam" },
+      { label: "Anna Danam", sa: "अन्नदानम्", href: "/donation/annadanam" },
+      { label: "Go Seva", sa: "गोदानम्", href: "/donation/go-danam" },
       { label: "Veda Rakshanam", sa: "वेदरक्षणम्", href: "/donation/veda-rakshanam" },
-      { label: "Deva Dhaanam", sa: "देवदानम्", href: "/donation/deva-danam" },
-      { label: "Arogya Dhaanam", sa: "आरोग्यदानम्", href: "/donation/aroghyadanam" },
-      { label: "Vriddhashrama Dhaanam", sa: "वृद्धाश्रमदानम्", href: "/donation/vrddhashrama-danam" },
+      { label: "Deva Danam", sa: "देवदानम्", href: "/donation/deva-danam" },
+      { label: "Arogya Danam", sa: "आरोग्यदानम्", href: "/donation/aroghyadanam" },
+      { label: "Vriddhashrama Danam", sa: "वृद्धाश्रमदानम्", href: "/donation/vrddhashrama-danam" },
     ],
   },
   { label: "Contact", sa: "सम्पर्कः", saRoman: "Samparkaḥ", href: "/contact" },
