@@ -72,10 +72,10 @@ const donationMeta = [
   { key: "VIDYADANAM", slug: "vidyadanam", title: "Vidya Danam", sa: "विद्यादानम्", tagline: "The gift of learning", image: "donVidya" as ImageKey },
   { key: "ANNADANAM", slug: "annadanam", title: "Anna Danam", sa: "अन्नदानम्", tagline: "The gift of food", image: "donAnna" as ImageKey },
   { key: "GO DANAM", slug: "go-danam", title: "Gosevā", sa: "गोसेवा", tagline: "Care for Gomata", image: "donGo" as ImageKey },
-  { key: "VEDA RAKSHANAM", slug: "veda-rakshanam", title: "Veda Rakshanam", sa: "वेदरक्षणम्", tagline: "Protecting the Vedas", image: "donVeda" as ImageKey },
-  { key: "DEVA DANAM", slug: "deva-danam", title: "Deva Danam", sa: "देवदानम्", tagline: "Offerings to the temple", image: "donDeva" as ImageKey },
+  { key: "VEDA RAKSHANAM", slug: "veda-rakshanam", title: "Veda Rakshanam", sa: "वेदरक्षणम्", tagline: "Protecting the Vedas", image: "auditVeda" as ImageKey },
+  { key: "DEVA DANAM", slug: "deva-danam", title: "Deva Danam", sa: "देवदानम्", tagline: "Offerings to the temple", image: "auditDeva" as ImageKey },
   { key: "AROGHYADANAM", slug: "aroghyadanam", title: "Arogya Danam", sa: "आरोग्यदानम्", tagline: "The gift of health", image: "donArogya" as ImageKey },
-  { key: "VRDDHASHRAMA DANAM", slug: "vrddhashrama-danam", title: "Vriddhashrama Danam", sa: "वृद्धाश्रमदानम्", tagline: "Shelter for our elders", image: "donVriddha" as ImageKey },
+  { key: "VRDDHASHRAMA DANAM", slug: "vrddhashrama-danam", title: "Vriddhashrama Danam", sa: "वृद्धाश्रमदानम्", tagline: "Shelter for our elders", image: "auditVriddha" as ImageKey },
 ] as const;
 
 export const donationCategories = donationMeta.map((m) => {
@@ -96,7 +96,7 @@ const ourStory: Page = {
   sa: "अस्माकं कथा",
   kicker: "Asmākaṃ Kathā",
   lead: clean(t.story.overview),
-  image: "ganeshaStatue",
+  image: "auditStory",
   sections: [
     {
       id: "vision",
@@ -297,7 +297,7 @@ const ritual: Page = {
   sa: "देवसेवाकार्यम्",
   kicker: "Devaseva Kārya",
   lead: "Devaseva Kārya — the service of the Divine. Daily worship, devotional pujas, sacred fires, life-cycle rites and the care of temples, all conducted with scriptural authenticity under qualified Acharyas.",
-  image: "yajna",
+  image: "auditRitual",
   sections: [
     {
       id: "kinds",
@@ -320,19 +320,19 @@ const ritualPage = (slug: string, title: string, sa: string, kicker: string, ima
 });
 
 const rituals: Page[] = [
-  ritualPage("puja", "Pūjā", "पूजा", "Devotional worship", "ganeshaStatue", clean(t.puja.intro), [
+  ritualPage("puja", "Pūjā", "पूजा", "Devotional worship", "auditPuja", clean(t.puja.intro), [
     { id: "puja", title: "Pūjā", sa: "पूजा", blocks: [{ t: "defs", items: defs(t.puja) }, requestNote, ritualLinks("Request a seva")] },
   ]),
-  ritualPage("homa", "Homa", "होमः", "Sacred fire", "yajna", clean(t.homa.intro), [
+  ritualPage("homa", "Homa", "होमः", "Sacred fire", "auditHoma", clean(t.homa.intro), [
     { id: "homa", title: "Homa", sa: "होमः", blocks: [{ t: "defs", items: defs(t.homa) }, requestNote, ritualLinks("Request a seva")] },
   ]),
-  ritualPage("nitya-seva", "Nitya Sevā", "नित्यसेवा", "Daily temple worship", "ganeshaMedieval", clean(t.nitya.intro), [
+  ritualPage("nitya-seva", "Nitya Sevā", "नित्यसेवा", "Daily temple worship", "auditNityaSeva", clean(t.nitya.intro), [
     { id: "nitya-seva", title: "Daily worship at the temple", sa: "नित्यसेवा", blocks: [{ t: "defs", items: defs(t.nitya) }, ritualLinks("Sponsor a daily seva")] },
   ]),
-  ritualPage("samskaras", "Saṃskāras", "संस्काराः", "Life-cycle rites of passage", "ganeshaMiniature", clean(t.samskaras.intro), [
+  ritualPage("samskaras", "Saṃskāras", "संस्काराः", "Life-cycle rites of passage", "auditSamskaras", clean(t.samskaras.intro), [
     { id: "samskaras", title: "Saṃskāras", sa: "संस्काराः", blocks: [{ t: "defs", items: defs(t.samskaras) }, requestNote, ritualLinks("Arrange a samskara")] },
   ]),
-  ritualPage("mandira-punarnirmanam", "Mandira Punarnirmāṇam", "मन्दिरपुनर्निर्माणम्", "Rebuilding the temple", "dravidaTemple", mandiraIntro, [
+  ritualPage("mandira-punarnirmanam", "Mandira Punarnirmāṇam", "मन्दिरपुनर्निर्माणम्", "Rebuilding the temple", "auditMandira", mandiraIntro, [
     {
       id: "meaning",
       title: "Raising a temple again",
@@ -422,7 +422,7 @@ const pilgrimage: Page = {
   sa: "तीर्थयात्रा",
   kicker: "Tīrtha Yātrā",
   lead: clean(t.pilgrimage.overview),
-  image: "dravidaTemple",
+  image: "auditPilgrimage",
   sections: [
     {
       id: "regions",
@@ -464,7 +464,7 @@ const plannedTrips: Page = {
   sa: "आयोजितयात्रा",
   kicker: "Tīrtha Yātrā",
   lead: "Customized Trips are journeys curated by the Trust for each region of Bharat. A Planned Trip is built entirely around you — your family, your dates and the temples you wish to visit. Tell us what you have in mind and the Trust will get back to you.",
-  image: "dravidaTemple",
+  image: "auditPilgrimage",
   sections: [
     {
       id: "how-it-works",
@@ -702,7 +702,7 @@ const donation: Page = {
   sa: "दानम्",
   kicker: "Danam",
   lead: "To give is the highest offering. Choose the seva closest to your heart: a student’s learning, a day’s meals, a cow’s care, a temple lamp or an elder’s shelter.",
-  image: "donAnna",
+  image: "auditDonation",
   sections: [
     {
       id: "ways",
@@ -788,7 +788,7 @@ const seniorLiving: Page = {
   sa: "वृद्धाश्रमम्",
   kicker: "Vṛddhāśrama",
   lead: clean(t.vana.overview),
-  image: "seniorLiving",
+  image: "auditSeniorLiving",
   sections: [
     {
       id: "homes",
@@ -846,11 +846,11 @@ const seniorPage = (slug: string, image: ImageKey, lead: string, sections: Secti
 };
 
 const seniorPages: Page[] = [
-  seniorPage("sadhanas", "ganeshaStatue", "The day begins in stillness — pre-dawn awakening, silent meditation and the quiet study of the scriptures.", [
+  seniorPage("sadhanas", "auditSadhanas", "The day begins in stillness — pre-dawn awakening, silent meditation and the quiet study of the scriptures.", [
     { id: "japa", title: "Japa and meditation", sa: "जपः", intro: "The day begins in stillness.", blocks: [{ t: "cards", items: [routineItem("Brahma Muhurta"), routineItem("Silent Meditation")] }] },
     { id: "svadhyaya", title: "Svādhyāya", sa: "स्वाध्यायः", intro: "Quiet study and reflection.", blocks: [{ t: "cards", items: [routineItem("Scriptural Study")] }, seniorLink()] },
   ]),
-  seniorPage("community-kitchen", "donAnna", "Wholesome, sattvic meals prepared with care — breakfast, lunch and dinner shared by the whole family of residents.", [
+  seniorPage("community-kitchen", "auditCommunityKitchen", "Wholesome, sattvic meals prepared with care — breakfast, lunch and dinner shared by the whole family of residents.", [
     {
       id: "meals",
       title: "Sattvic meals through the day",
@@ -861,7 +861,7 @@ const seniorPages: Page[] = [
       ],
     },
   ]),
-  seniorPage("aroghyam", "donArogya", "Health care for body and mind — regular check-ups, Ayurvedic guidance and a peaceful, healing environment.", [
+  seniorPage("aroghyam", "auditAroghyam", "Health care for body and mind — regular check-ups, Ayurvedic guidance and a peaceful, healing environment.", [
     {
       id: "health",
       title: "Holistic healthcare",
@@ -873,14 +873,14 @@ const seniorPages: Page[] = [
       ],
     },
   ]),
-  seniorPage("devalayam", "dravidaTemple", "The temple is the centre of the day — morning darshan, evening worship, bhajans and satsang.", [
+  seniorPage("devalayam", "auditDevalayam", "The temple is the centre of the day — morning darshan, evening worship, bhajans and satsang.", [
     { id: "darshan", title: "Temple darshan and chanting", sa: "दर्शनम्", blocks: [{ t: "cards", items: [routineItem("Temple Darshan")] }] },
     { id: "evening", title: "Evening worship and satsang", sa: "सत्सङ्गम्", intro: "Evenings in good company.", blocks: [{ t: "cards", items: [routineItem("Temple Evening"), routineItem("Satsang")] }, seniorLink()] },
   ]),
-  seniorPage("yoga", "yajna", "Gentle practices for strength, balance and calm — Yoga, Prāṇāyāma and quiet walks.", [
+  seniorPage("yoga", "auditYoga", "Gentle practices for strength, balance and calm — Yoga, Prāṇāyāma and quiet walks.", [
     { id: "yoga", title: "Yoga and movement", sa: "योगः", blocks: [{ t: "cards", items: [routineItem("Yoga"), routineItem("Light Physical")] }, seniorLink()] },
   ]),
-  seniorPage("vihara", "keralaTemple", "Gentle service, time with the young and unhurried rest — a life of purpose and community.", [
+  seniorPage("vihara", "auditVihara", "Gentle service, time with the young and unhurried rest — a life of purpose and community.", [
     { id: "seva", title: "Tulasī Sevā and community", sa: "तुलसीसेवा", intro: "Gentle service keeps hands and heart useful.", blocks: [{ t: "cards", items: [routineItem("Community Seva"), routineItem("Intergenerational")] }] },
     { id: "family", title: "One spiritual family", sa: "वसुधैव कुटुम्बकम्", blocks: [{ t: "cards", items: [pillarItem("Mentorship"), pillarItem("Community Life"), routineItem("Rest")] }, seniorLink()] },
   ]),
@@ -907,7 +907,7 @@ const knowledgeCentre: Page = {
   sa: "ज्ञानकेन्द्रम्",
   kicker: "Jñānakendram",
   lead: "Where knowledge reaches everyone — a library of sacred texts and classes open to all, online and in person.",
-  image: "library",
+  image: "auditKnowledge",
   sections: [
     {
       id: "centres",
@@ -933,7 +933,7 @@ const granthalayam: Page = {
   sa: "ग्रन्थालयम्",
   kicker: "Library & research",
   lead: clean(t.library.overview),
-  image: "library",
+  image: "auditLibrary",
   sections: [
     { id: "library", title: "Library & Śodhasaṃsthānam", sa: "ग्रन्थसंग्रहः", blocks: [{ t: "p", text: clean(t.library.overview) }] },
     { id: "bhagavad-gita", title: "Bhagavad Gītā", sa: "भगवद्गीता", blocks: [{ t: "p", text: clean(t.library.gita) }] },
@@ -982,7 +982,7 @@ const eJnana: Page = {
   sa: "ई-ज्ञानकेन्द्रम्",
   kicker: "Indian wisdom and digital learning",
   lead: "Community classes in scripture, online and in person — open to anyone who wishes to learn, from wherever they are.",
-  image: "galClass",
+  image: "auditEJnana",
   sections: [
     {
       id: "classes",
@@ -1097,7 +1097,7 @@ const IndianSchool: Page = {
   sa: "गुरुकुलम्",
   kicker: "Gurukulam",
   lead: gk("GURUKULAM"),
-  image: "gurukulam",
+  image: "auditGurukulam",
   sections: [
     { id: "pathashala", title: "Vedavāṇī Pāṭhaśālā", sa: "वेदवाणी पाठशाला", intro: "The residential gurukulam", blocks: [{ t: "p", text: gk("GURUKULAM") }] },
     { id: "wisdom", title: "Wisdom as a way of life", sa: "ज्ञानं जीवनम्", blocks: [{ t: "p", text: gk("GURUKULAM OVERVIEW") }] },
@@ -1113,7 +1113,7 @@ const IndianSchool: Page = {
 };
 
 const schoolPages: Page[] = [
-  schoolPage("panchamukhi-shikshana", "Pañcamukhī Śikṣaṇa", "पञ्चमुखी शिक्षणम्", "Five dimensions of education", "gurukulam", clean(t.panchamukhi.intro), [
+  schoolPage("panchamukhi-shikshana", "Pañcamukhī Śikṣaṇa", "पञ्चमुखी शिक्षणम्", "Five dimensions of education", "auditPanchamukhi", clean(t.panchamukhi.intro), [
     {
       id: "panchamukhi-shikshana",
       title: "The Five Pillars of Education",
@@ -1138,7 +1138,7 @@ const schoolPages: Page[] = [
     { id: "dual-path", title: "Dual-path education & NIOS", sa: "द्विमार्गशिक्षा", blocks: [{ t: "p", text: gk("DUAL-PATH") }] },
     { id: "languages", title: "Languages", sa: "भाषाः", blocks: [{ t: "p", text: gk("MULTILINGUAL") }] },
   ]),
-  schoolPage("dinacharya", "Dinacharya", "दिनचर्या", "A disciplined day", "gurukulam", dinacharya[0], [
+  schoolPage("dinacharya", "Dinacharya", "दिनचर्या", "A disciplined day", "auditDinacharya", dinacharya[0], [
     {
       id: "dinacharya",
       title: "A disciplined day — Dinacharya",
@@ -1148,7 +1148,7 @@ const schoolPages: Page[] = [
     },
     { id: "character", title: "Positive discipline & character", sa: "शीलम्", blocks: [{ t: "p", text: gk("POSITIVE DISCIPLINE") }] },
   ]),
-  schoolPage("nivasa", "Nivāsa", "निवासः", "Residential life & campus", "gurukulam", gk("RESIDENTIAL LIFE"), [
+  schoolPage("nivasa", "Nivāsa", "निवासः", "Residential life & campus", "auditNivasa", gk("RESIDENTIAL LIFE"), [
     { id: "residential-life", title: "Residential life & campus", sa: "निवासः", blocks: [{ t: "p", text: gk("RESIDENTIAL LIFE") }] },
     { id: "free-provision", title: "100% free residential provision", sa: "निःशुल्कम्", blocks: [{ t: "p", text: gk("100% FREE") }, { t: "links", items: [{ label: "Sponsor a student", href: "/donation/vidyadanam" }] }] },
     { id: "student-life", title: "Student life & activities", sa: "छात्रजीवनम्", blocks: [{ t: "p", text: gk("STUDENT LIFE") }] },
