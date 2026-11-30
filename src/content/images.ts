@@ -49,6 +49,213 @@ const make = (file: string | string[], alt: string, glyph: string, credit?: stri
 };
 
 export const images = {
+  auditEJnana: make(
+    "/images/audit-replacements/ejnana-new.jpg",
+    "Illustrative photograph: Digital education and learning",
+    "ॐ",
+    "Illustrative photograph - attribution pending",
+    "50% 25%"
+  ),
+
+  auditLibrary: make(
+    "/images/audit-replacements/library-new.jpg",
+    "Illustrative photograph: Traditional library and sacred texts",
+    "ॐ",
+    "Illustrative photograph - attribution pending",
+    "50% 25%"
+  ),
+
+  auditVriddha: make(
+    "/images/audit-replacements/vriddha-new.jpg",
+    "Illustrative photograph: Senior citizen care",
+    "ॐ",
+    "Illustrative photograph - attribution pending",
+    "50% 25%"
+  ),
+
+  auditDeva: make(
+    "/images/audit-replacements/deva-new.jpg",
+    "Illustrative photograph: Devotional temple offerings",
+    "ॐ",
+    "Illustrative photograph - attribution pending",
+    "50% 25%"
+  ),
+
+  auditVeda: make(
+    "/images/audit-replacements/veda-new.jpg",
+    "Illustrative photograph: Traditional Vedic learning",
+    "ॐ",
+    "Illustrative photograph - attribution pending",
+    "50% 25%"
+  ),
+
+  auditDonation: make(
+    "/images/audit-replacements/donation-new.jpg",
+    "Illustrative photograph: Community charitable service",
+    "ॐ",
+    "Illustrative photograph - attribution pending",
+    "50% 25%"
+  ),
+
+  auditMandira: make(
+    "/images/audit-replacements/mandira-new.jpg",
+    "Illustrative photograph: Temple architecture and restoration",
+    "ॐ",
+    "Illustrative photograph - attribution pending",
+    "50% 40%"
+  ),
+
+  auditSamskaras: make(
+    "/images/audit-replacements/samskaras-new.jpg",
+    "Illustrative photograph: Traditional Hindu ceremony",
+    "ॐ",
+    "Illustrative photograph - attribution pending",
+    "50% 20%"
+  ),
+
+  auditNityaSeva: make(
+    "/images/audit-replacements/nitya-seva-new.jpg",
+    "Illustrative photograph: Daily temple worship",
+    "ॐ",
+    "Illustrative photograph - attribution pending",
+    "50% 20%"
+  ),
+
+  auditHoma: make(
+    "/images/audit-replacements/homa-new.jpg",
+    "Illustrative photograph: Traditional homa ceremony",
+    "ॐ",
+    "Illustrative photograph - attribution pending",
+    "50% 30%"
+  ),
+
+  auditPuja: make(
+    "/images/audit-replacements/puja-new.jpg",
+    "Illustrative photograph: Hindu worship",
+    "ॐ",
+    "Illustrative photograph - attribution pending",
+    "50% 25%"
+  ),
+
+  auditSadhanas: make(
+    "/images/audit-replacements/sadhanas-new.jpg",
+    "Illustrative photograph of spiritual practices",
+    "साधना",
+    "Illustrative photograph - attribution pending",
+    "50% 20%"
+  ),
+
+  auditAroghyam: make(
+    "/images/audit-replacements/aroghyam-new.jpg",
+    "Illustrative photograph of elderly healthcare",
+    "आरोग्यम्",
+    "Illustrative photograph - attribution pending",
+    "50% 15%"
+  ),
+
+  auditDevalayam: make(
+    "/images/audit-replacements/devalayam-new.jpg",
+    "Illustrative photograph of temple worship",
+    "देवालयम्",
+    "Illustrative photograph - attribution pending",
+    "50% 35%"
+  ),
+
+  auditYoga: make(
+    "/images/audit-replacements/yoga-new.jpg",
+    "Illustrative photograph of yoga practice",
+    "योग",
+    "Illustrative photograph - attribution pending",
+    "50% 20%"
+  ),
+
+  auditSeniorLiving: make(
+    "/images/audit-replacements/senior-living-new.jpg",
+    "Illustrative photograph representing senior living",
+    "वृद्ध",
+    "Illustrative photograph - attribution pending",
+    "50% 20%"
+  ),
+
+  auditCommunityKitchen: make(
+    "/images/audit-replacements/community-kitchen-new.jpg",
+    "Illustrative photograph of community dining",
+    "अन्न",
+    "Illustrative photograph - attribution pending",
+    "50% 25%"
+  ),
+
+  auditVihara: make(
+    "/images/audit-replacements/vihara-new.jpg",
+    "Illustrative photograph representing outdoor recreation",
+    "विहार",
+    "Illustrative photograph - attribution pending",
+    "50% 30%"
+  ),
+
+  auditPanchamukhi: make(
+    "/images/audit-replacements/panchamukhi-new.jpg",
+    "Illustrative photograph of traditional education",
+    "विद्या",
+    "Illustrative photograph - attribution pending",
+    "50% 20%"
+  ),
+
+  auditDinacharya: make(
+    "/images/audit-replacements/dinacharya-new.jpg",
+    "Illustrative photograph of yoga and daily discipline",
+    "योग",
+    "Illustrative photograph - attribution pending",
+    "50% 25%"
+  ),
+
+  auditNivasa: make(
+    "/images/audit-replacements/nivasa-new.jpg",
+    "Illustrative photograph of student accommodation",
+    "निवास",
+    "50% 40%"
+  ),
+
+  auditStory: make(
+    "/images/audit-replacements/story-new.jpg",
+    "Illustrative photograph of Hindu temple heritage",
+    "ॐ",
+    "Illustrative photograph - attribution pending",
+    "50% 35%"
+  ),
+
+  auditRitual: make(
+    "/images/audit-replacements/ritual-new.jpg",
+    "Illustrative photograph of Hindu worship",
+    "यज्ञ",
+    "Illustrative photograph - attribution pending",
+    "50% 25%"
+  ),
+
+  auditPilgrimage: make(
+    "/images/audit-replacements/pilgrimage-new.jpg",
+    "Illustrative photograph representing pilgrimage",
+    "तीर्थ",
+    "Illustrative photograph - attribution pending",
+    "50% 30%"
+  ),
+
+  auditGurukulam: make(
+    "/images/audit-replacements/gurukulam-new.jpg",
+    "Illustrative photograph of traditional education",
+    "गुरु",
+    "Illustrative photograph - attribution pending",
+    "50% 15%"
+  ),
+
+  auditKnowledge: make(
+    "/images/audit-replacements/knowledge-new.jpg",
+    "Illustrative photograph of traditional knowledge",
+    "ग्रन्थ",
+    "Illustrative photograph - attribution pending",
+    "50% 50%"
+  ),
+
   puja: make(
     ["https://cdn.99pandit.com/images/blogsimg/ganesh%20puja%203.webp", "God Ganesh statue. 01.JPG"],
     "Ganesha puja ceremony",
@@ -160,7 +367,13 @@ export const images = {
   galCampus: make(["/images/gallery/paramarth.png", "Parmarth4.jpg"], "Illustrative photograph of traditional gurukul education", "गुरुकुल", "Avighna Trust website", "50% 45%"),
   galTemple: make(["/images/gallery/temple-goshala.jpg"], "Illustrative photograph of cows in a goshala", "गो", "Avighna Trust website", "50% 45%"),
   galClass: make(["/images/donation/vidyadanam.jpg", "/images/library/library.jpg"], "Classroom learning — students studying together", "कक्षा", "Avighna Trust website", "50% 20%"),
-  galYoga: make(["/images/hero/gurukulam-desktop.jpg"], "Yoga and meditation sessions", "योग", "Avighna Trust website", "50% 20%"),
+  galYoga: make(
+  ["/images/gallery/yoga.svg"],
+  "Illustration representing yoga and meditation",
+  "योग",
+  "Illustration · Avighna Trust website",
+  "50% 50%"
+),
   galChant: make(["/images/donation/veda-rakshanam.jpg", "Vedic students chanting.jpg"], "Vedic teaching", "वेद", "Avighna Trust website", "50% 50%"),
   galRitual: make(["Yajna1.jpg", "/images/donation/deva-danam.jpg"], "Homams and pujas", "यज्ञ", "Avighna Trust website", "50% 50%"),
   galTour: make(["/images/library/library.jpg", "/images/gallery/paramarth.png"], "A virtual tour of the campus", "दर्शन", "Avighna Trust website", "50% 50%"),
@@ -230,18 +443,82 @@ export const imageCaptions: Partial<Record<ImageKey, string>> = {
 
 export type HeroSlideImage = { desktop: SiteImage; mobile: SiteImage };
 
-const hero = (slide: string, glyph: string, alt: string, focus = "50% 40%"): HeroSlideImage => ({
-  desktop: make([`/images/hero/${slide}-desktop.jpg`], alt, glyph, "Avighna Trust website", focus),
-  mobile: make([`/images/hero/${slide}-mobile.jpg`], alt, glyph, "Avighna Trust website", focus),
+const hero = (
+  slide: string,
+  glyph: string,
+  alt: string,
+  focus = "50% 40%",
+  replacement?: string,
+  credit = "Avighna Trust website"
+): HeroSlideImage => ({
+  desktop: make(
+    [replacement ?? `/images/hero/${slide}-desktop.jpg`],
+    alt,
+    glyph,
+    credit,
+    focus
+  ),
+  mobile: make(
+    [replacement ?? `/images/hero/${slide}-mobile.jpg`],
+    alt,
+    glyph,
+    credit,
+    focus
+  ),
 });
 
 export const heroImages = {
-  story: hero("story", "ॐ", "A meditating figure at the heart of a luminous mandala"),
-  ritual: hero("ritual", "यज्ञ", "A devotee making an offering before a temple being built"),
-  pilgrimage: hero("pilgrimage", "तीर्थ", "Pilgrims walking towards a golden temple gateway", "50% 40%"),
-  donation: hero("donation", "दान", "Trust volunteers handing out Avighna Foundation provision bags — Anna Danam", "50% 40%"),
-  gurukulam: hero("gurukulam", "गुरु", "Students seated in a circle for study and meditation"),
-  knowledge: hero("knowledge", "ग्रन्थ", "Readers among the shelves of a library"),
+  story: hero(
+    "story",
+    "ॐ",
+    "Illustrative image of Hindu temple heritage",
+    "50% 35%",
+    "/images/audit-replacements/story-new.jpg",
+    "Illustrative photograph — attribution pending"
+  ),
+
+  ritual: hero(
+    "ritual",
+    "यज्ञ",
+    "Illustrative image of traditional Hindu worship",
+    "50% 25%",
+    "/images/audit-replacements/ritual-new.jpg",
+    "Illustrative photograph — attribution pending"
+  ),
+
+  pilgrimage: hero(
+    "pilgrimage",
+    "तीर्थ",
+    "Illustrative image representing Hindu pilgrimage",
+    "50% 30%",
+    "/images/audit-replacements/pilgrimage-new.jpg",
+    "Illustrative photograph — attribution pending"
+  ),
+
+  donation: hero(
+    "donation",
+    "दान",
+    "Provision distribution during Anna Danam",
+    "50% 25%"
+  ),
+
+  gurukulam: hero(
+    "gurukulam",
+    "गुरु",
+    "Illustrative image representing traditional education",
+    "50% 15%",
+    "/images/audit-replacements/gurukulam-new.jpg",
+    "Illustrative photograph — attribution pending"
+  ),
+
+  knowledge: hero(
+    "knowledge",
+    "ग्रन्थ",
+    "Illustrative image representing traditional knowledge",
+    "50% 50%",
+    "/images/audit-replacements/knowledge-new.jpg",
+    "Illustrative photograph — attribution pending"
+  ),
 } satisfies Record<string, HeroSlideImage>;
 
 export type HeroKey = keyof typeof heroImages;
