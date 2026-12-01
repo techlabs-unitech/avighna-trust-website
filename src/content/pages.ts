@@ -70,11 +70,11 @@ const contactLink = (label = "Write to us"): Block => ({
 /** Donation categories: sheet keys → routes */
 const donationMeta = [
   { key: "VIDYADANAM", slug: "vidyadanam", title: "Vidya Danam", sa: "विद्यादानम्", tagline: "The gift of learning", image: "donVidya" as ImageKey },
-  { key: "ANNADANAM", slug: "annadanam", title: "Anna Danam", sa: "अन्नदानम्", tagline: "The gift of food", image: "donAnna" as ImageKey },
+  { key: "ANNADANAM", slug: "annadanam", title: "Anna Danam", sa: "अन्नदानम्", tagline: "Providing wholesome meals", image: "donAnna" as ImageKey },
   { key: "GO DANAM", slug: "go-danam", title: "Gosevā", sa: "गोसेवा", tagline: "Care for Gomata", image: "donGo" as ImageKey },
   { key: "VEDA RAKSHANAM", slug: "veda-rakshanam", title: "Veda Rakshanam", sa: "वेदरक्षणम्", tagline: "Protecting the Vedas", image: "auditVeda" as ImageKey },
   { key: "DEVA DANAM", slug: "deva-danam", title: "Deva Danam", sa: "देवदानम्", tagline: "Offerings to the temple", image: "auditDeva" as ImageKey },
-  { key: "AROGHYADANAM", slug: "aroghyadanam", title: "Arogya Danam", sa: "आरोग्यदानम्", tagline: "The gift of health", image: "donArogya" as ImageKey },
+  { key: "AROGHYADANAM", slug: "aroghyadanam", title: "Arogya Danam", sa: "आरोग्यदानम्", tagline: "Supporting healthcare and wellness", image: "donArogya" as ImageKey },
   { key: "VRDDHASHRAMA DANAM", slug: "vrddhashrama-danam", title: "Vriddhashrama Danam", sa: "वृद्धाश्रमदानम्", tagline: "Shelter for our elders", image: "auditVriddha" as ImageKey },
 ] as const;
 

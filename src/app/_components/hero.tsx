@@ -185,11 +185,7 @@ export function Hero({ emblem }: { emblem: ReactNode }) {
           </p>
           <h1 className={styles.title}>{slide.title}</h1>
           <p className={styles.text}>{slide.text}</p>
-          {true && (
-  <small style={{ display: "block", marginTop: "12px", opacity: 0.85 }}>
-    Illustrative photograph
-  </small>
-)}
+
           <div className={styles.actions}>
             {slide.actions.map((a) => (
               <Link className={a.ghost ? styles.btnGhost : styles.btnPrimary} href={a.href} key={a.href}>

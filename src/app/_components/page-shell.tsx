@@ -234,18 +234,7 @@ export function PageShell({ page, parents = [] }: { page: Page; parents?: { labe
           </div>
           <span className={styles.heroVeil} />
           <div className={styles.heroInner}>
-  {page.image.startsWith("audit") && (
-    <small
-      style={{
-        display: "block",
-        marginBottom: "8px",
-        opacity: 0.85,
-        fontSize: "12px"
-      }}
-    >
-      Illustrative photograph
-    </small>
-  )}
+
             <nav aria-label="Breadcrumb" className={styles.crumbs}>
               <Link href="/">Home</Link>
               {parents.map((p) => (
