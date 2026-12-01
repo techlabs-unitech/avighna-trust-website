@@ -351,7 +351,7 @@ export const images = {
   /** Senior Living section on the home page — a real photograph of the elders. */
   seniorLivingHome: make(["/images/senior-living/senior-living.jpg"], "Smiling elders together — Senior Living", "वृद्ध", "Avighna Trust website", "50% 15%"),
   /** Contact page. */
-  contactUs: make(["/images/contact/contact-us.jpg"], "Illustrative photograph representing office assistance", "सम्पर्कः", "Avighna Trust website", "50% 15%"),
+  contactUs: make(["/images/audit-replacements/contact-new.jpg"], "Illustrative photograph representing office assistance", "सम्पर्कः", "Avighna Trust website", "50% 15%"),
 
   /* ───────── Donation cards (home page) — a picture for every dhaanam.
    * A file you put at /public/images/donation/<name>.jpg is used first; the illustration beside it is the fallback. ───────── */
@@ -384,20 +384,20 @@ export const images = {
    * putting a "/images/..." path at the front of any list. */
   stKeralam: make(["Thiruvananthapuram Padmanabhaswamy Temple.jpg", "009392022 Guruvayur temple, Kerala 004.jpg"], "Padmanabhaswamy Temple, Thiruvananthapuram, Kerala", "केरळ", undefined, "50% 45%"),
   stDravida: make(["Madurai Temple Gopuram1 TamilNadu.jpg", "Rameswaram temple (11).jpg", "Arunachalam temple.jpg"], "Gopuram of the Meenakshi Amman Temple, Madurai, Tamil Nadu", "द्रविड", undefined, "50% 40%"),
-  stKarnataka: make(["Sringeri Sharadamba Temple.jpg", "Udupi Krishna Temple.jpg", "Banashankari Temple.jpg"], "Temple in Karnataka", "कर्णाट"),
-  stAndhra: make(["Tirumala Venkateswara Temple.jpg", "Tirumala temple.jpg", "Srisailam temple.jpg"], "Temple at Tirumala, Andhra Pradesh", "आन्ध्र"),
+  stKarnataka: make(["/images/pilgrimage/sringeri.jpg"], "Temple in Karnataka", "कर्णाट"),
+  stAndhra: make(["/images/pilgrimage/tirumala.jpg"], "Temple at Tirumala, Andhra Pradesh", "आन्ध्र"),
   stUttarPradesh: make(["Varanasi Ghats.jpg", "Kashi Vishwanath Temple.jpg", "Dashashwamedh Ghat, Varanasi.jpg"], "The ghats of the Ganga at Varanasi, Uttar Pradesh", "काशी"),
   stUttarakhand: make(["Badrinath Temple, Uttarakhand (Photo- Vishwanath Negi).jpg", "Ganga temple of Gangotri.jpg", "Devotees at the Badrinath Temple in Uttarakhand, India.jpg"], "Badrinath Temple in the Himalaya, Uttarakhand", "बद्री", undefined, "50% 55%"),
-  stHimachal: make(["Jwalamukhi Temple.jpg", "Jwala Ji Temple.jpg", "Naina Devi Temple.jpg"], "Devi temple in Himachal Pradesh", "हिमाचल"),
+  stHimachal: make(["/images/pilgrimage/jwalamukhi.jpg"], "Devi temple in Himachal Pradesh", "हिमाचल"),
   stKashmir: make(["Shankaracharya Temple, Srinagar.jpg", "Shankaracharya Temple.jpg", "Vaishno Devi Bhawan.jpg"], "Shankaracharya Temple above Srinagar, Kashmir", "कश्मीर"),
   stPunjabHaryana: make(["Brahma Sarovar, Kurukshetra.jpg", "Brahma Sarovar Kurukshetra.jpg", "Kurukshetra Brahma Sarovar.jpg"], "Brahma Sarovar, Kurukshetra, Haryana", "कुरुक्षेत्र"),
   stOdisha: make(["Temple-Jagannath.jpg", "PURI JAGANATHA TEMPLE, PURI, ORISSA, INDIA, ASIA.jpg"], "Jagannath Temple, Puri, Odisha", "जगन्नाथ", undefined, "50% 35%"),
   stWestBengal: make(["Dakshineswar Kali Temple.jpg", "Dakshineswar temple.jpg", "Kalighat Kali Temple.jpg"], "Dakshineswar Kali Temple on the Hooghly, West Bengal", "काली"),
-  stBihar: make(["Vishnupad Temple, Gaya.jpg", "Vishnupad Mandir.jpg", "Baidyanath Temple, Deoghar.jpg"], "Vishnupad Temple, Gaya, Bihar", "गया"),
+  stBihar: make(["/images/pilgrimage/vishnupad.jpg"], "Vishnupad Temple, Gaya, Bihar", "गया"),
   stAssam: make(["Kamakhya Temple.jpg", "Kamakhya temple, Guwahati.jpg", "Kamakhya Temple Assam.jpg"], "Kamakhya Temple, Guwahati, Assam", "कामाख्या"),
-  stTelangana: make(["Yadagirigutta Temple.jpg", "Bhadrachalam Temple.jpg", "Thousand Pillar Temple, Warangal.jpg"], "Temple in Telangana", "तेलङ्गाना"),
-  stPuducherry: make(["Manakula Vinayagar Temple.jpg", "Manakula Vinayagar Temple, Puducherry.jpg"], "Manakula Vinayagar Temple, Puducherry", "पुदुच्चेरी"),
-  stLakshadweep: make(["Lakshadweep.jpg", "Kavaratti island.jpg"], "The islands of Lakshadweep", "लक्षद्वीपम्"),
+  stTelangana: make(["/images/pilgrimage/yadagirigutta.jpg"], "Temple in Telangana", "तेलङ्गाना"),
+  stPuducherry: make(["/images/pilgrimage/manakula-vinayagar.jpg"], "Manakula Vinayagar Temple, Puducherry", "पुदुच्चेरी"),
+  stLakshadweep: make(["/images/pilgrimage/lakshadweep.jpg"], "The islands of Lakshadweep", "लक्षद्वीपम्"),
   stGujarat: make(["Dwarkadheesh temple.jpg", "Somnath temple.jpg"], "Dwarkadhish Temple, Dwarka, Gujarat", "द्वारका"),
   stMaharashtra: make(["Trimbakeshwar Temple.jpg", "Vitthal Temple, Pandharpur.jpg", "Pandharpur Vitthal Temple.jpg"], "Temple in Maharashtra", "महाराष्ट्र"),
   stRajasthan: make(["Brahma Temple, Pushkar.jpg", "Pushkar Brahma Temple.jpg", "Pushkar Lake.jpg"], "Brahma Temple at Pushkar, Rajasthan", "पुष्कर"),

@@ -1,3 +1,4 @@
+import { categorySlug } from "@/lib/gallery-categories";
 import Link from "next/link";
 import type { Metadata } from "next";
 import sheet from "@/content/sheet.json";
@@ -264,7 +265,7 @@ export default function Home() {
           <ul className={styles.galGrid} aria-label="Gallery categories">
             {galleryTiles.map((g) => (
               <li key={g.name}>
-                <Link className={styles.galTile} href="/gallery">
+                <Link className={styles.galTile} href={`/gallery#${categorySlug(g.name)}`}>
                   <Photo name={g.image} width={700} alt="" />
                   <span className={styles.galName}>{g.name}</span>
                 </Link>

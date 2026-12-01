@@ -44,8 +44,8 @@ export async function POST(request: Request) {
   if (!(tripGenders as readonly string[]).includes(gender)) errors.gender = "Please choose an option.";
   if (days === null) errors.days = "Please enter the number of days (1 to 90).";
   if (address.length < 5 || address.length > 500) errors.address = "Address must be between 5 and 500 characters.";
-  if (elders === null) errors.elders = "Please enter the number of elders (0 if none).";
-  if (kids === null) errors.kids = "Please enter the number of kids (0 if none).";
+  if (elders === null) errors.elders = "Please enter the number of senior citizens (0 if none).";
+  if (kids === null) errors.kids = "Please enter the number of children (0 if none).";
   if (places.length === 0) errors.places = "Choose at least one place you wish to visit.";
   if (!(tripGuide as readonly string[]).includes(guide)) errors.travelGuide = "Please choose Yes or No.";
   if (!(tripModes as readonly string[]).includes(mode)) errors.travelMode = "Please choose a mode of travel.";

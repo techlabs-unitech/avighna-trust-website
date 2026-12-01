@@ -20,3 +20,22 @@
 .grid img:hover {
   transform: none;
 }
+
+/* Audit: volunteer photograph presentation */
+.grid img {
+  width: 100%;
+  height: 230px;
+  object-fit: contain !important;
+  object-position: center !important;
+  transform: none !important;
+}
+
+.grid li:hover img {
+  transform: none !important;
+}
+
+@media (max-width: 600px) {
+  .grid img {
+    height: 200px;
+  }
+}

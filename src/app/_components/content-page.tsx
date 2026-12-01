@@ -106,7 +106,7 @@ export function ContentPage({
             <span className={styles.artworkRing} aria-hidden="true" />
             <span className={styles.artworkSymbol} aria-hidden="true">{artwork?.symbol ?? "॥"}</span>
             <span className={styles.artworkTitle}>{artwork?.title ?? eyebrow}</span>
-            <span className={styles.artworkNote}>{artwork?.note ?? "Illustrative motif"}</span>
+
           </div>
           )}
         </section>
@@ -123,11 +123,11 @@ export function ContentPage({
           <div className={styles.relatedLinks}>
             {related.map(({ href, label }) => (
               <Link className={styles.relatedLink} href={href} key={href}>
-                {label} <span aria-hidden="true">↗</span>
+                {label} <span aria-hidden="true">→</span>
               </Link>
             ))}
-            <Link className={styles.ctaLink} href="/contact">
-              View enquiry information <span aria-hidden="true">↗</span>
+            <Link className={styles.ctaLink} href={activePath === "/contact" ? "#enquiry-form" : "/contact#enquiry-form"}>
+              {activePath === "/contact" ? "Send an enquiry" : "Contact the Trust"} <span aria-hidden="true">→</span>
             </Link>
           </div>
         </section>

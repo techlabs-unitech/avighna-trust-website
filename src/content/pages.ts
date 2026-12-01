@@ -64,7 +64,7 @@ const outsideSitesNote: Block = {
 
 const contactLink = (label = "Write to us"): Block => ({
   t: "links",
-  items: [{ label, href: "/contact" }],
+  items: [{ label, href: `/contact?subject=${encodeURIComponent(label)}#enquiry-form` }],
 });
 
 /** Donation categories: sheet keys → routes */
@@ -195,62 +195,6 @@ const ourStory: Page = {
             { title: "Tirtha Yatra", sa: "तीर्थयात्रा", text: "Guided pilgrimages to sacred temples and tirthas across Bharat.", href: "/pilgrimage" },
             { title: "Devaseva Karya", sa: "देवसेवाकार्यम्", text: "Pujas, homas, nitya seva and samskaras, performed under qualified Acharyas.", href: "/ritual" },
             { title: "Danam", sa: "दानम्", text: "Give food, learning, health and shelter, and turn giving into seva.", href: "/donation" },
-          ],
-        },
-      ],
-    },
-    {
-      id: "samsthapaka",
-      title: "Founders",
-      sa: "संस्थापकाः",
-      intro: "The Trust and its Management",
-      blocks: [
-        {
-          t: "p",
-          text: "Avighna Trust is a charitable trust established to preserve, practise and propagate the Vedas, Sanskrit and the spiritual heritage of Bharat through the unbroken Guru–Shishya Parampara. It runs Vedavani Pathashala, a residential gurukulam, together with a library and research division, an elders’ home and community learning.",
-        },
-        {
-          t: "p",
-          text: "The Trust is run by its Management, who are responsible for its aims, its finances and the care of every person who lives and studies here. They are guided by learned advisors, so that the Trust’s work stays transparent, honest and accountable to the people it serves.",
-        },
-        {
-          t: "note",
-          title: "To be added",
-          text: "The founders’ names, their photographs and a short account of how the Trust began will be shared here.",
-        },
-      ],
-    },
-    {
-      id: "management",
-      title: "Management",
-      sa: "व्यवस्थापनम्",
-      intro: "Management & governance",
-      blocks: [
-        { t: "p", text: clean(t.trust.nyasinaha) },
-        {
-          t: "people",
-          groups: [
-            { title: "Management Committee", sa: "प्रबन्धसमितिः", members: tbd(3) },
-            { title: "Advisory Board", sa: "मार्गदर्शकमण्डलम्", members: tbd(3) },
-            { title: "Gurukula Governing Council", sa: "गुरुकुलपरिषद्", members: tbd(3) },
-          ],
-        },
-      ],
-    },
-    {
-      id: "manyatha",
-      title: "Recognitions",
-      sa: "मान्यता",
-      intro: "Registrations, accounts and tax exemptions",
-      blocks: [
-        {
-          t: "docs",
-          items: [
-            { label: "Trust Incorporation", text: "Deed and registration of the Trust", href: "/documents/trust-incorporation.pdf" },
-            { label: "Bank Account", text: "The Trust’s bank account details", href: "/documents/bank-account.pdf" },
-            { label: "Darpan Certificate", text: "NITI Aayog NGO Darpan registration", href: "/documents/darpan-certificate.pdf" },
-            { label: "Income Tax Exemption 12A", text: "Exemption of the Trust’s income", href: "/documents/income-tax-exemption-12a.pdf" },
-            { label: "Income Tax Exemption 80G", text: "Tax benefit for donors", href: "/documents/income-tax-exemption-80g.pdf" },
           ],
         },
       ],
@@ -564,7 +508,7 @@ const donationOptions: Record<string, OptionGroup[]> = {
         { label: "Hostel fee", text: "Residential accommodation and utilities on the Gurukulam campus.", unit: "per student, per year" },
         { label: "Sattvic food", text: "Three wholesome vegetarian meals a day.", unit: "per student, per year" },
         { label: "Books, study materials and uniform", text: "Books, notebooks, uniforms and an educational kit.", unit: "per student, per year" },
-        { label: "NIOS registration and examination fees", text: "Fees for the nationally recognised NIOS academic certificates.", unit: "per student, per year" },
+        { label: "Academic registration and examination support", text: "Support for academic registration and examination expenses, subject to programme requirements.", unit: "per student, per year" },
         { label: "Healthcare", text: "Regular check-ups, medicines and emergency care.", unit: "per student, per year" },
         { label: "Complete sponsorship", text: "All of the above for one student.", unit: "per student, per year" },
       ],
@@ -1086,7 +1030,7 @@ const schoolPage = (slug: string, title: string, sa: string, kicker: string, ima
 
 const schoolChildren = [
   { slug: "panchamukhi-shikshana", title: "Pañcamukhī Śikṣaṇa", sa: "पञ्चमुखी शिक्षणम्", text: clean(t.panchamukhi.intro) },
-  { slug: "blended-learning", title: "Blended Learning", sa: "मिश्रशिक्षणम्", text: gk("DUAL-PATH") },
+  { slug: "blended-learning", title: "Blended Learning", sa: "मिश्रशिक्षणम्", text: "Contact the Trust for current academic programmes, curriculum and certification details." },
   { slug: "dinacharya", title: "Dinacharya", sa: "दिनचर्या", text: dinacharya[0] },
   { slug: "nivasa", title: "Nivāsa", sa: "निवासः", text: gk("RESIDENTIAL LIFE") },
 ];
@@ -1135,7 +1079,7 @@ const schoolPages: Page[] = [
     },
   ]),
   schoolPage("blended-learning", "Blended Learning", "मिश्रशिक्षणम्", "Dual-path education", "palmLeaf", gk("DUAL-PATH"), [
-    { id: "dual-path", title: "Dual-path education & NIOS", sa: "द्विमार्गशिक्षा", blocks: [{ t: "p", text: gk("DUAL-PATH") }] },
+    { id: "dual-path", title: "Traditional and academic education", sa: "द्विमार्गशिक्षा", blocks: [{ t: "p", text: "Contact the Trust for current academic programmes, curriculum and certification details." }] },
     { id: "languages", title: "Languages", sa: "भाषाः", blocks: [{ t: "p", text: gk("MULTILINGUAL") }] },
   ]),
   schoolPage("dinacharya", "Dinacharya", "दिनचर्या", "A disciplined day", "auditDinacharya", dinacharya[0], [
@@ -1150,7 +1094,7 @@ const schoolPages: Page[] = [
   ]),
   schoolPage("nivasa", "Nivāsa", "निवासः", "Residential life & campus", "auditNivasa", gk("RESIDENTIAL LIFE"), [
     { id: "residential-life", title: "Residential life & campus", sa: "निवासः", blocks: [{ t: "p", text: gk("RESIDENTIAL LIFE") }] },
-    { id: "free-provision", title: "100% free residential provision", sa: "निःशुल्कम्", blocks: [{ t: "p", text: gk("100% FREE") }, { t: "links", items: [{ label: "Sponsor a student", href: "/donation/vidyadanam" }] }] },
+    { id: "free-provision", title: "Residential education and student support", sa: "आवासीयशिक्षा", blocks: [{ t: "p", text: "Contact the Trust for current residential facilities, fees and available student support." }, { t: "links", items: [{ label: "Sponsor a student", href: "/donation/vidyadanam" }] }] },
     { id: "student-life", title: "Student life & activities", sa: "छात्रजीवनम्", blocks: [{ t: "p", text: gk("STUDENT LIFE") }] },
   ]),
 ];

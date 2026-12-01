@@ -144,7 +144,7 @@ function Blocks({ blocks }: { blocks: Block[] }) {
                             <span>{it.text}</span>
                           </div>
                           <div className={styles.optAmount}>
-                            <b data-pending={it.amount ? undefined : true}>{it.amount ?? "Amount to be confirmed"}</b>
+                            {it.amount && <b>{it.amount}</b>}
                             {it.unit && <small>{it.unit}</small>}
                           </div>
                         </li>

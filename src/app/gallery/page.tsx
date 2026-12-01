@@ -27,9 +27,7 @@ export default async function GalleryPage() {
           <p className={styles.kicker}>वीथिका · Vīthikā</p>
           <h1>Gallery</h1>
           <p className={styles.lead}>
-            Photographs and short videos of our Danam seva — Vidya, Anna, Go, Veda Rakshanam, Deva, Arogya and Vriddhashrama — and of campus life,
-            the temple and goshala, classes, yoga, Vedic teaching and rituals. Each category begins with a few words about it and five small pictures;
-            choose “See more” to open them all, and tap any small photo to see it in full.
+            Explore photographs of seva and community initiatives. Browse the available categories and select a photograph to view it in full.
           </p>
         </section>
 

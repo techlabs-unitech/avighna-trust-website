@@ -40,7 +40,7 @@ export const CATEGORY_INFO: Record<string, { sa: string; blurb: string }> = {
       "Anna Danam is the gift of food, offered with respect to everyone who comes. Here are provision bags being packed, carried and handed over, and the volunteers whose hands make the seva possible.",
   },
   "Go Seva": {
-    sa: "गोदानम्",
+    sa: "गोसेवा",
     blurb:
       "Go Seva is the care of Gomata, the cow. These pictures show cows being fed and looked after, with fresh fodder and gentle hands, in the goshala that is part of the life of the Trust.",
   },

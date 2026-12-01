@@ -31,7 +31,7 @@ const slides: Slide[] = [
     image: "gurukulam",
     menu: { label: "Gurukulam", sa: "गुरुकुलम्" },
     title: "The Home of Spiritual Knowledge and the Vedas",
-    text: "At Vedavani Pathashala, students live with their Gurus in the ancient Guru-Shishya Parampara — Vedic Teaching, Sanskrit and recognised NIOS education, with boarding, food and healthcare.",
+    text: "Discover Vedic learning, Sanskrit and the traditional Guru-Shishya Parampara at Vedavani Pathashala. Contact the Trust for programme and residential admission details.",
     actions: [{ label: "Visit the Pathashala", href: "/Indian-school" }],
   },
   {
