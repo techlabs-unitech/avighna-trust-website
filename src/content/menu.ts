@@ -37,7 +37,7 @@ export const menu: MenuItem[] = [
   {
     label: "Our Story",
     sa: "अस्माकं कथा",
-    saRoman: "Asmākaṁ Kathā",
+    saRoman: "Asmākaṃ Kathā",
     href: "/our-story",
     links: [
       { label: "Vision", sa: "दृष्टिः", href: "/our-story#vision" },
@@ -45,9 +45,6 @@ export const menu: MenuItem[] = [
       { label: "Guiding Values", sa: "मूल्यानि", href: "/our-story#values" },
       { label: "Guru Smaraṇam", sa: "गुरुस्मरणम्", href: "/our-story#guru-smaranam" },
       { label: "Nara Seva Nārāyaṇa Seva", sa: "नरसेवा नारायणसेवा", href: "/our-story#service" },
-      { label: "Founders", sa: "संस्थापकाः", href: "/our-story#samsthapaka" },
-      { label: "Management", sa: "व्यवस्थापनम्", href: "/our-story#management" },
-      { label: "Recognitions", sa: "मान्यता", href: "/our-story#manyatha" },
     ],
   },
   {
@@ -148,16 +145,16 @@ export const menu: MenuItem[] = [
   {
     label: "Donation",
     sa: "दानम्",
-    saRoman: "Dhaanam",
+    saRoman: "Danam",
     href: "/donation",
     links: [
-      { label: "Vidya Dhaanam", sa: "विद्यादानम्", href: "/donation/vidyadanam" },
-      { label: "Anna Dhaanam", sa: "अन्नदानम्", href: "/donation/annadanam" },
+      { label: "Vidya Danam", sa: "विद्यादानम्", href: "/donation/vidyadanam" },
+      { label: "Anna Danam", sa: "अन्नदानम्", href: "/donation/annadanam" },
       { label: "Go Sevā", sa: "गोसेवा", href: "/donation/go-danam" },
       { label: "Veda Rakshanam", sa: "वेदरक्षणम्", href: "/donation/veda-rakshanam" },
-      { label: "Deva Dhaanam", sa: "देवदानम्", href: "/donation/deva-danam" },
-      { label: "Arogya Dhaanam", sa: "आरोग्यदानम्", href: "/donation/aroghyadanam" },
-      { label: "Vriddhashrama Dhaanam", sa: "वृद्धाश्रमदानम्", href: "/donation/vrddhashrama-danam" },
+      { label: "Deva Danam", sa: "देवदानम्", href: "/donation/deva-danam" },
+      { label: "Arogya Danam", sa: "आरोग्यदानम्", href: "/donation/aroghyadanam" },
+      { label: "Vriddhashrama Danam", sa: "वृद्धाश्रमदानम्", href: "/donation/vrddhashrama-danam" },
     ],
   },
   { label: "Contact", sa: "सम्पर्कः", saRoman: "Samparkaḥ", href: "/contact" },

@@ -11,7 +11,7 @@ import { VolunteerPhotos } from "../_components/volunteer-photos";
 export const metadata: Metadata = {
   title: "Volunteers · स्वयंसेवकाः | Avighna Trust",
   description:
-    "Learn about ways to contribute, and review the volunteer registration form prepared for future institutional use.",
+    "Explore volunteering opportunities and register your interest in serving the Trust.",
 };
 
 export default function VolunteerPage() {
@@ -19,10 +19,10 @@ export default function VolunteerPage() {
     <ContentPage
       activePath="/volunteers"
       eyebrow="Volunteers · स्वयंसेवकाः"
-      title={<>Offer your time, <em>with sincerity.</em></>}
-      description="Volunteering can support learning, community outreach, cultural programmes and service, subject to verified institutional needs and arrangements."
+      title={<>Offer your time, <em>with sincerity</em></>}
+      description="Volunteers help with teaching, temple service, the goshala, events, outreach and more. Tell us how you would like to help."
     >
-      <PageSection eyebrow="Ways to contribute" title={<>Where you can help.</>}>
+      <PageSection eyebrow="Ways to contribute" title={<>Where you can help</>}>
         <p>
           Selfless service is one of our guiding values. Whatever your skill, there is a place for it in the work of the Trust.
         </p>
@@ -43,14 +43,11 @@ export default function VolunteerPage() {
         />
       </PageSection>
 
-      <PageSection eyebrow="Registration interest" title={<>Tell us about your interest.</>}>
+      <PageSection eyebrow="Registration interest" title={<>Tell us about your interest</>}>
         <SubmissionForm type="volunteer" />
         <NotePanel title="Important note">
           <p>
-            Submitting this form expresses interest only. The site does not
-            confirm a volunteer opportunity, response time or email receipt.
-            Submission availability depends on configured Supabase and abuse
-            protection services.
+            Submitting this form registers your interest only. It does not confirm a volunteering placement.
           </p>
         </NotePanel>
       </PageSection>

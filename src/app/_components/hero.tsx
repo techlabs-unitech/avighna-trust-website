@@ -19,7 +19,7 @@ const slides: Slide[] = [
   {
     id: "story",
     image: "story",
-    menu: { label: "Asmākaṁ Kathā", sa: "अस्माकं कथा" },
+    menu: { label: "Asmākaṃ Kathā", sa: "अस्माकं कथा" },
     title: "Preserving Sanatana Dharma & Uplifting Society",
     text: "“At Avighna Foundation, we dedicate wealth, property and human effort to the service of The Divine and Humanity without desire for profit.”",
     actions: [
@@ -30,16 +30,16 @@ const slides: Slide[] = [
     id: "gurukulam",
     image: "gurukulam",
     menu: { label: "Gurukulam", sa: "गुरुकुलम्" },
-    title: "The Home of Spiritual Knowledge and Vedas",
-    text: "At Vedavani Patashala, students live with their Gurus in the ancient Guru-Shishya Parampara — Vedic Teaching, Sanskrit and recognised NIOS education, with boarding, food and healthcare.",
-    actions: [{ label: "Visit the Patashala", href: "/Indian-school" }],
+    title: "The Home of Spiritual Knowledge and the Vedas",
+    text: "Discover Vedic learning, Sanskrit and the traditional Guru-Shishya Parampara at Vedavani Pathashala. Contact the Trust for programme and residential admission details.",
+    actions: [{ label: "Visit the Pathashala", href: "/Indian-school" }],
   },
   {
     id: "knowledge",
     image: "knowledge",
-    menu: { label: "Jñāna Kendra", sa: "ज्ञानकेन्द्रम्" },
+    menu: { label: "Jñānakendram", sa: "ज्ञानकेन्द्रम्" },
     title: "Knowledge as a way of life",
-    text: "Classes for all who wish to learn Sanskrit, Vedas, Mantras, Shlokas through both offline as well as online mode. The library is equipped with sacred texts, rare palm leaf manuscripts and a large digital repository.",
+    text: "Classes are open to all who wish to learn Sanskrit, the Vedas, mantras and shlokas, both online and in person. The library houses sacred texts, rare palm-leaf manuscripts and an extensive digital repository.",
     actions: [
       { label: "Library", href: "/knowledge-centre/granthalayam" },
       { label: "E-Learning Centre", href: "/knowledge-centre/e-jnana-kendram", ghost: true },
@@ -48,9 +48,9 @@ const slides: Slide[] = [
   {
     id: "ritual",
     image: "ritual",
-    menu: { label: "Devaseva Kārya", sa: "देवसेवाकार्यम्" },
+    menu: { label: "Devasevākāryam", sa: "देवसेवाकार्यम्" },
     title: "Worship as the Vedas ordain",
-    text: "Daily Rituals, Pujas, Homams, Samskaras performed by learned Acharyas at select temples for the welfare of your family and friends. Reviving and Renovating old temples to preserve the ancient Indian Culture & Heritage.",
+    text: "Daily rituals, pujas, homas and samskaras are performed by learned acharyas at selected temples for the well-being of families and communities. Restoring and renovating historic temples to preserve India's cultural and spiritual heritage.",
     actions: [
       { label: "Explore Divine Services", href: "/ritual" },
     ],
@@ -69,7 +69,7 @@ const slides: Slide[] = [
     id: "donation",
     image: "donation",
     menu: { label: "Donation", sa: "दानम्" },
-    title: "Dhaanam Dharmasya Moolam",
+    title: "Danam Dharmasya Moolam",
     text: "Charity is the root of righteousness. Selfless giving is a foundational pillar of living a righteous life. Donate to support a student’s learning, a day’s meal, a cow’s care or an elder’s shelter.",
     actions: [
       { label: "Ways to give", href: "/donation" },
@@ -185,6 +185,7 @@ export function Hero({ emblem }: { emblem: ReactNode }) {
           </p>
           <h1 className={styles.title}>{slide.title}</h1>
           <p className={styles.text}>{slide.text}</p>
+
           <div className={styles.actions}>
             {slide.actions.map((a) => (
               <Link className={a.ghost ? styles.btnGhost : styles.btnPrimary} href={a.href} key={a.href}>

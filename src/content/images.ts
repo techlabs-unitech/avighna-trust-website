@@ -49,6 +49,213 @@ const make = (file: string | string[], alt: string, glyph: string, credit?: stri
 };
 
 export const images = {
+  auditEJnana: make(
+    "/images/audit-replacements/ejnana-new.jpg",
+    "Digital education and learning",
+    "ॐ",
+    "Image attribution pending",
+    "50% 25%"
+  ),
+
+  auditLibrary: make(
+    "/images/audit-replacements/library-new.jpg",
+    "Traditional library and sacred texts",
+    "ॐ",
+    "Image attribution pending",
+    "50% 25%"
+  ),
+
+  auditVriddha: make(
+    "/images/audit-replacements/vriddha-new.jpg",
+    "Senior citizen care",
+    "ॐ",
+    "Image attribution pending",
+    "50% 25%"
+  ),
+
+  auditDeva: make(
+    "/images/audit-replacements/deva-new.jpg",
+    "Devotional temple offerings",
+    "ॐ",
+    "Image attribution pending",
+    "50% 25%"
+  ),
+
+  auditVeda: make(
+    "/images/audit-replacements/veda-new.jpg",
+    "Traditional Vedic learning",
+    "ॐ",
+    "Image attribution pending",
+    "50% 25%"
+  ),
+
+  auditDonation: make(
+    "/images/audit-replacements/donation-new.jpg",
+    "Community charitable service",
+    "ॐ",
+    "Image attribution pending",
+    "50% 25%"
+  ),
+
+  auditMandira: make(
+    "/images/audit-replacements/mandira-new.jpg",
+    "Temple architecture and restoration",
+    "ॐ",
+    "Image attribution pending",
+    "50% 40%"
+  ),
+
+  auditSamskaras: make(
+    "/images/audit-replacements/samskaras-new.jpg",
+    "Traditional Hindu ceremony",
+    "ॐ",
+    "Image attribution pending",
+    "50% 20%"
+  ),
+
+  auditNityaSeva: make(
+    "/images/audit-replacements/nitya-seva-new.jpg",
+    "Daily temple worship",
+    "ॐ",
+    "Image attribution pending",
+    "50% 20%"
+  ),
+
+  auditHoma: make(
+    "/images/audit-replacements/homa-new.jpg",
+    "Traditional homa ceremony",
+    "ॐ",
+    "Image attribution pending",
+    "50% 30%"
+  ),
+
+  auditPuja: make(
+    "/images/audit-replacements/puja-new.jpg",
+    "Hindu worship",
+    "ॐ",
+    "Image attribution pending",
+    "50% 25%"
+  ),
+
+  auditSadhanas: make(
+    "/images/audit-replacements/sadhanas-new.jpg",
+    "Photograph of spiritual practices",
+    "साधना",
+    "Image attribution pending",
+    "50% 20%"
+  ),
+
+  auditAroghyam: make(
+    "/images/audit-replacements/aroghyam-new.jpg",
+    "Photograph of elderly healthcare",
+    "आरोग्यम्",
+    "Image attribution pending",
+    "50% 15%"
+  ),
+
+  auditDevalayam: make(
+    "/images/audit-replacements/devalayam-new.jpg",
+    "Photograph of temple worship",
+    "देवालयम्",
+    "Image attribution pending",
+    "50% 35%"
+  ),
+
+  auditYoga: make(
+    "/images/audit-replacements/yoga-new.jpg",
+    "Photograph of yoga practice",
+    "योग",
+    "Image attribution pending",
+    "50% 20%"
+  ),
+
+  auditSeniorLiving: make(
+    "/images/audit-replacements/senior-living-new.jpg",
+    "Photograph representing senior living",
+    "वृद्ध",
+    "Image attribution pending",
+    "50% 20%"
+  ),
+
+  auditCommunityKitchen: make(
+    "/images/audit-replacements/community-kitchen-new.jpg",
+    "Photograph of community dining",
+    "अन्न",
+    "Image attribution pending",
+    "50% 25%"
+  ),
+
+  auditVihara: make(
+    "/images/audit-replacements/vihara-new.jpg",
+    "Photograph representing outdoor recreation",
+    "विहार",
+    "Image attribution pending",
+    "50% 30%"
+  ),
+
+  auditPanchamukhi: make(
+    "/images/audit-replacements/panchamukhi-new.jpg",
+    "Photograph of traditional education",
+    "विद्या",
+    "Image attribution pending",
+    "50% 20%"
+  ),
+
+  auditDinacharya: make(
+    "/images/audit-replacements/dinacharya-new.jpg",
+    "Photograph of yoga and daily discipline",
+    "योग",
+    "Image attribution pending",
+    "50% 25%"
+  ),
+
+  auditNivasa: make(
+    "/images/audit-replacements/nivasa-new.jpg",
+    "Photograph of student accommodation",
+    "निवास",
+    "50% 40%"
+  ),
+
+  auditStory: make(
+    "/images/audit-replacements/story-new.jpg",
+    "Photograph of Hindu temple heritage",
+    "ॐ",
+    "Image attribution pending",
+    "50% 35%"
+  ),
+
+  auditRitual: make(
+    "/images/audit-replacements/ritual-new.jpg",
+    "Photograph of Hindu worship",
+    "यज्ञ",
+    "Image attribution pending",
+    "50% 25%"
+  ),
+
+  auditPilgrimage: make(
+    "/images/audit-replacements/pilgrimage-new.jpg",
+    "Photograph representing pilgrimage",
+    "तीर्थ",
+    "Image attribution pending",
+    "50% 30%"
+  ),
+
+  auditGurukulam: make(
+    "/images/audit-replacements/gurukulam-new.jpg",
+    "Photograph of traditional education",
+    "गुरु",
+    "Image attribution pending",
+    "50% 15%"
+  ),
+
+  auditKnowledge: make(
+    "/images/audit-replacements/knowledge-new.jpg",
+    "Photograph of traditional knowledge",
+    "ग्रन्थ",
+    "Image attribution pending",
+    "50% 50%"
+  ),
+
   puja: make(
     ["https://cdn.99pandit.com/images/blogsimg/ganesh%20puja%203.webp", "God Ganesh statue. 01.JPG"],
     "Ganesha puja ceremony",
@@ -136,31 +343,37 @@ export const images = {
     "50% 50%",
   ),
   /** Gurukulam slide — a guru teaching students. */
-  gurukulam: make(["/images/gallery/paramarth.png", "Parmarth4.jpg"], "A guru teaching students in a gurukul", "गुरु", "Avighna Trust website", "50% 50%"),
+  gurukulam: make(["/images/gallery/paramarth.png", "Parmarth4.jpg"], "A guru teaching students in a gurukul", "गुरु", "Avighna Trust website", "50% 20%"),
   /** Library (Granthālayam) — the reading room. */
   library: make(["/images/library/library.jpg"], "Readers browsing the shelves of a bright library", "ग्रन्थ", "Avighna Trust website", "50% 50%"),
   /** Senior Living (Vṛddhāśrama) — the elders' family. */
-  seniorLiving: make(["/images/senior-living/senior-living.jpg"], "Smiling elders together — Senior Living", "वृद्ध", "Avighna Trust website", "50% 35%"),
+  seniorLiving: make(["/images/senior-living/senior-living.jpg"], "Smiling elders together — Senior Living", "वृद्ध", "Avighna Trust website", "50% 15%"),
   /** Senior Living section on the home page — a real photograph of the elders. */
-  seniorLivingHome: make(["/images/senior-living/senior-living.jpg"], "Smiling elders together — Senior Living", "वृद्ध", "Avighna Trust website", "45% 40%"),
+  seniorLivingHome: make(["/images/senior-living/senior-living.jpg"], "Smiling elders together — Senior Living", "वृद्ध", "Avighna Trust website", "50% 15%"),
   /** Contact page. */
-  contactUs: make(["/images/contact/contact-us.jpg"], "A friendly member of the Trust office, ready to help", "सम्पर्कः", "Avighna Trust website", "50% 30%"),
+  contactUs: make(["/images/audit-replacements/contact-new.jpg"], "Photograph representing office assistance", "सम्पर्कः", "Avighna Trust website", "50% 15%"),
 
   /* ───────── Donation cards (home page) — a picture for every dhaanam.
    * A file you put at /public/images/donation/<name>.jpg is used first; the illustration beside it is the fallback. ───────── */
-  donVidya: make(["/images/donation/vidyadanam.jpg"], "Students studying together — Vidya Dhaanam", "विद्या", "Avighna Trust website", "50% 50%"),
-  donAnna: make(["/images/donation/annadanam.jpg"], "Devotees being served a sattvic meal — Anna Dhaanam", "अन्न", "Avighna Trust website", "50% 50%"),
-  donGo: make(["/images/donation/go-danam.jpg"], "Villagers feeding fresh fodder to cows — Go Sevā", "गो", "Avighna Trust website", "50% 45%"),
+  donVidya: make(["/testimonials/images/vidya-dhaanam-2026-06-03-01.jpg"], "Vidya Danam donation activity", "विद्या", "Avighna Trust event gallery", "50% 15%"),
+  donAnna: make(["/testimonials/images/anna-dhaanam-01-provision-bags-ready.jpeg"], "Provision bags prepared for Anna Danam distribution", "अन्न", "Avighna Trust event gallery", "50% 50%"),
+  donGo: make(["/testimonials/images/go-dhaanam-2026-09-03.jpg"], "Cattle care during a Go Sevā activity", "गो", "Avighna Trust event gallery", "50% 35%"),
   donVeda: make(["/images/donation/veda-rakshanam.jpg"], "The Vedas and the sacred syllable Om — Veda Rakshanam", "वेद", "Avighna Trust website", "50% 50%"),
-  donDeva: make(["/images/donation/deva-danam.jpg"], "A golden temple gateway with an offering hand — Deva Dhaanam", "देव", "Avighna Trust website", "50% 45%"),
-  donArogya: make(["/images/donation/arogyadanam.jpg"], "A doctor examining a child at a free health camp — Arogya Dhaanam", "आरोग्य", "Avighna Trust website", "50% 50%"),
-  donVriddha: make(["/images/donation/vriddhashrama.jpg", "/images/donation/vriddhashrama.svg"], "Elders resting under a banyan tree — Vriddhashrama Dhaanam", "वृद्ध", "Illustration · Avighna Trust website", "50% 50%"),
+  donDeva: make(["/images/donation/deva-danam.jpg"], "A golden temple gateway with an offering hand — Deva Danam", "देव", "Avighna Trust website", "50% 45%"),
+  donArogya: make(["/testimonials/images/arogya-dhaanam-2026-08-07-01.jpg"], "Arogya Danam support activity", "आरोग्य", "Avighna Trust event gallery", "50% 15%"),
+  donVriddha: make(["/images/donation/vriddhashrama.svg"], "Illustration representing care for senior citizens", "वृद्ध", "Illustration · Avighna Trust website", "50% 50%"),
 
   /* ───────── Gallery categories (home page) — add your own at /public/images/gallery/<name>.jpg and it is used first ───────── */
-  galCampus: make(["/images/gallery/paramarth.png", "Parmarth4.jpg"], "Campus life — students seated with their Guru at the Pathashala", "गुरुकुल", "Avighna Trust website", "50% 45%"),
-  galTemple: make(["/images/gallery/temple-goshala.jpg"], "The goshala — cows in the care of the Trust", "गो", "Avighna Trust website", "50% 45%"),
-  galClass: make(["/images/donation/vidyadanam.jpg", "/images/library/library.jpg"], "Classroom learning — students studying together", "कक्षा", "Avighna Trust website", "50% 50%"),
-  galYoga: make(["/images/hero/gurukulam-desktop.jpg"], "Yoga and meditation sessions", "योग", "Avighna Trust website", "50% 60%"),
+  galCampus: make(["/images/gallery/paramarth.png", "Parmarth4.jpg"], "Photograph of traditional gurukul education", "गुरुकुल", "Avighna Trust website", "50% 45%"),
+  galTemple: make(["/images/gallery/temple-goshala.jpg"], "Photograph of cows in a goshala", "गो", "Avighna Trust website", "50% 45%"),
+  galClass: make(["/images/donation/vidyadanam.jpg", "/images/library/library.jpg"], "Classroom learning — students studying together", "कक्षा", "Avighna Trust website", "50% 20%"),
+  galYoga: make(
+  ["/images/gallery/yoga.svg"],
+  "Illustration representing yoga and meditation",
+  "योग",
+  "Illustration · Avighna Trust website",
+  "50% 50%"
+),
   galChant: make(["/images/donation/veda-rakshanam.jpg", "Vedic students chanting.jpg"], "Vedic teaching", "वेद", "Avighna Trust website", "50% 50%"),
   galRitual: make(["Yajna1.jpg", "/images/donation/deva-danam.jpg"], "Homams and pujas", "यज्ञ", "Avighna Trust website", "50% 50%"),
   galTour: make(["/images/library/library.jpg", "/images/gallery/paramarth.png"], "A virtual tour of the campus", "दर्शन", "Avighna Trust website", "50% 50%"),
@@ -171,20 +384,20 @@ export const images = {
    * putting a "/images/..." path at the front of any list. */
   stKeralam: make(["Thiruvananthapuram Padmanabhaswamy Temple.jpg", "009392022 Guruvayur temple, Kerala 004.jpg"], "Padmanabhaswamy Temple, Thiruvananthapuram, Kerala", "केरळ", undefined, "50% 45%"),
   stDravida: make(["Madurai Temple Gopuram1 TamilNadu.jpg", "Rameswaram temple (11).jpg", "Arunachalam temple.jpg"], "Gopuram of the Meenakshi Amman Temple, Madurai, Tamil Nadu", "द्रविड", undefined, "50% 40%"),
-  stKarnataka: make(["Sringeri Sharadamba Temple.jpg", "Udupi Krishna Temple.jpg", "Banashankari Temple.jpg"], "Temple in Karnataka", "कर्णाट"),
-  stAndhra: make(["Tirumala Venkateswara Temple.jpg", "Tirumala temple.jpg", "Srisailam temple.jpg"], "Temple at Tirumala, Andhra Pradesh", "आन्ध्र"),
+  stKarnataka: make(["/images/pilgrimage/sringeri.jpg"], "Temple in Karnataka", "कर्णाट"),
+  stAndhra: make(["/images/pilgrimage/tirumala.jpg"], "Temple at Tirumala, Andhra Pradesh", "आन्ध्र"),
   stUttarPradesh: make(["Varanasi Ghats.jpg", "Kashi Vishwanath Temple.jpg", "Dashashwamedh Ghat, Varanasi.jpg"], "The ghats of the Ganga at Varanasi, Uttar Pradesh", "काशी"),
   stUttarakhand: make(["Badrinath Temple, Uttarakhand (Photo- Vishwanath Negi).jpg", "Ganga temple of Gangotri.jpg", "Devotees at the Badrinath Temple in Uttarakhand, India.jpg"], "Badrinath Temple in the Himalaya, Uttarakhand", "बद्री", undefined, "50% 55%"),
-  stHimachal: make(["Jwalamukhi Temple.jpg", "Jwala Ji Temple.jpg", "Naina Devi Temple.jpg"], "Devi temple in Himachal Pradesh", "हिमाचल"),
+  stHimachal: make(["/images/pilgrimage/jwalamukhi.jpg"], "Devi temple in Himachal Pradesh", "हिमाचल"),
   stKashmir: make(["Shankaracharya Temple, Srinagar.jpg", "Shankaracharya Temple.jpg", "Vaishno Devi Bhawan.jpg"], "Shankaracharya Temple above Srinagar, Kashmir", "कश्मीर"),
   stPunjabHaryana: make(["Brahma Sarovar, Kurukshetra.jpg", "Brahma Sarovar Kurukshetra.jpg", "Kurukshetra Brahma Sarovar.jpg"], "Brahma Sarovar, Kurukshetra, Haryana", "कुरुक्षेत्र"),
   stOdisha: make(["Temple-Jagannath.jpg", "PURI JAGANATHA TEMPLE, PURI, ORISSA, INDIA, ASIA.jpg"], "Jagannath Temple, Puri, Odisha", "जगन्नाथ", undefined, "50% 35%"),
   stWestBengal: make(["Dakshineswar Kali Temple.jpg", "Dakshineswar temple.jpg", "Kalighat Kali Temple.jpg"], "Dakshineswar Kali Temple on the Hooghly, West Bengal", "काली"),
-  stBihar: make(["Vishnupad Temple, Gaya.jpg", "Vishnupad Mandir.jpg", "Baidyanath Temple, Deoghar.jpg"], "Vishnupad Temple, Gaya, Bihar", "गया"),
+  stBihar: make(["/images/pilgrimage/vishnupad.jpg"], "Vishnupad Temple, Gaya, Bihar", "गया"),
   stAssam: make(["Kamakhya Temple.jpg", "Kamakhya temple, Guwahati.jpg", "Kamakhya Temple Assam.jpg"], "Kamakhya Temple, Guwahati, Assam", "कामाख्या"),
-  stTelangana: make(["Yadagirigutta Temple.jpg", "Bhadrachalam Temple.jpg", "Thousand Pillar Temple, Warangal.jpg"], "Temple in Telangana", "तेलङ्गाना"),
-  stPuducherry: make(["Manakula Vinayagar Temple.jpg", "Manakula Vinayagar Temple, Puducherry.jpg"], "Manakula Vinayagar Temple, Puducherry", "पुदुच्चेरी"),
-  stLakshadweep: make(["Lakshadweep.jpg", "Kavaratti island.jpg"], "The islands of Lakshadweep", "लक्षद्वीपम्"),
+  stTelangana: make(["/images/pilgrimage/yadagirigutta.jpg"], "Temple in Telangana", "तेलङ्गाना"),
+  stPuducherry: make(["/images/pilgrimage/manakula-vinayagar.jpg"], "Manakula Vinayagar Temple, Puducherry", "पुदुच्चेरी"),
+  stLakshadweep: make(["/images/pilgrimage/lakshadweep.jpg"], "The islands of Lakshadweep", "लक्षद्वीपम्"),
   stGujarat: make(["Dwarkadheesh temple.jpg", "Somnath temple.jpg"], "Dwarkadhish Temple, Dwarka, Gujarat", "द्वारका"),
   stMaharashtra: make(["Trimbakeshwar Temple.jpg", "Vitthal Temple, Pandharpur.jpg", "Pandharpur Vitthal Temple.jpg"], "Temple in Maharashtra", "महाराष्ट्र"),
   stRajasthan: make(["Brahma Temple, Pushkar.jpg", "Pushkar Brahma Temple.jpg", "Pushkar Lake.jpg"], "Brahma Temple at Pushkar, Rajasthan", "पुष्कर"),
@@ -206,12 +419,12 @@ export type ImageKey = keyof typeof images;
 export const imageCaptions: Partial<Record<ImageKey, string>> = {
   ganeshaStatue: "A stone statue of Lord Ganesha, remover of obstacles, in a temple — the guiding spirit of Avighna.",
   ganeshaMedieval: "A carved 13th-century statue of Lord Ganesha, from the long tradition of Ganesha worship.",
-  ganeshaMiniature: "A Indian Basohli miniature painting (c. 1730) of Lord Ganesha in classical Indian court-art style.",
+  ganeshaMiniature: "An Indian Basohli miniature painting (c. 1730) of Lord Ganesha in classical Indian court-art style.",
   yajna: "Priests chanting Vedic mantras around the sacred fire during a yajña.",
   dravidaTemple: "The towering gopuram of the Meenakshi Amman Temple, Madurai — a landmark of Dravida temple architecture.",
   keralaTemple: "Padmanabhaswamy Temple in Thiruvananthapuram, Kerala, one of the great temples of the South.",
-  library: "Readers among the shelves of the library — the reading room of our Granthālayam.",
-  seniorLiving: "Elders of the Trust’s family, together — a life of dignity, reflection and purpose.",
+  library: "Photograph of a library reading room.",
+  seniorLiving: "Photograph representing senior living and companionship.",
   gomata: "A cow decorated with colour and flowers — Gomata, whose care is one of the Trust’s sevas of giving.",
   palmLeaf: "A 16th-century Vedic palm-leaf manuscript from Kerala — the kind of text our Granthālayam preserves.",
   gurukulam: "A guru teaching his students in the Indian gurukul, the Guru–Śiṣya Paramparā we carry forward.",
@@ -230,18 +443,82 @@ export const imageCaptions: Partial<Record<ImageKey, string>> = {
 
 export type HeroSlideImage = { desktop: SiteImage; mobile: SiteImage };
 
-const hero = (slide: string, glyph: string, alt: string, focus = "50% 40%"): HeroSlideImage => ({
-  desktop: make([`/images/hero/${slide}-desktop.jpg`], alt, glyph, "Avighna Trust website", focus),
-  mobile: make([`/images/hero/${slide}-mobile.jpg`], alt, glyph, "Avighna Trust website", focus),
+const hero = (
+  slide: string,
+  glyph: string,
+  alt: string,
+  focus = "50% 40%",
+  replacement?: string,
+  credit = "Avighna Trust website"
+): HeroSlideImage => ({
+  desktop: make(
+    [replacement ?? `/images/hero/${slide}-desktop.jpg`],
+    alt,
+    glyph,
+    credit,
+    focus
+  ),
+  mobile: make(
+    [replacement ?? `/images/hero/${slide}-mobile.jpg`],
+    alt,
+    glyph,
+    credit,
+    focus
+  ),
 });
 
 export const heroImages = {
-  story: hero("story", "ॐ", "A meditating figure at the heart of a luminous mandala"),
-  ritual: hero("ritual", "यज्ञ", "A devotee making an offering before a temple being built"),
-  pilgrimage: hero("pilgrimage", "तीर्थ", "Pilgrims walking towards a golden temple gateway", "50% 40%"),
-  donation: hero("donation", "दान", "Trust volunteers handing out Avighna Foundation provision bags — Anna Dhaanam", "50% 40%"),
-  gurukulam: hero("gurukulam", "गुरु", "Students seated in a circle for study and meditation"),
-  knowledge: hero("knowledge", "ग्रन्थ", "Readers among the shelves of a library"),
+  story: hero(
+    "story",
+    "ॐ",
+    "Illustrative image of Hindu temple heritage",
+    "50% 35%",
+    "/images/audit-replacements/story-new.jpg",
+    "Image attribution pending"
+  ),
+
+  ritual: hero(
+    "ritual",
+    "यज्ञ",
+    "Illustrative image of traditional Hindu worship",
+    "50% 25%",
+    "/images/audit-replacements/ritual-new.jpg",
+    "Image attribution pending"
+  ),
+
+  pilgrimage: hero(
+    "pilgrimage",
+    "तीर्थ",
+    "Illustrative image representing Hindu pilgrimage",
+    "50% 30%",
+    "/images/audit-replacements/pilgrimage-new.jpg",
+    "Image attribution pending"
+  ),
+
+  donation: hero(
+    "donation",
+    "दान",
+    "Provision distribution during Anna Danam",
+    "50% 25%"
+  ),
+
+  gurukulam: hero(
+    "gurukulam",
+    "गुरु",
+    "Illustrative image representing traditional education",
+    "50% 15%",
+    "/images/audit-replacements/gurukulam-new.jpg",
+    "Image attribution pending"
+  ),
+
+  knowledge: hero(
+    "knowledge",
+    "ग्रन्थ",
+    "Illustrative image representing traditional knowledge",
+    "50% 50%",
+    "/images/audit-replacements/knowledge-new.jpg",
+    "Image attribution pending"
+  ),
 } satisfies Record<string, HeroSlideImage>;
 
 export type HeroKey = keyof typeof heroImages;
