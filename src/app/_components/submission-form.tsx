@@ -21,13 +21,14 @@ const volunteerAreas = [
   "Teaching",
   "Sanskrit promotion",
   "Temple services",
-  "Events",
+  "Event management",
   "Farming",
-  "Library",
+  "Goshala service",
+  "Library care",
   "Publications",
-  "IT",
-  "Media",
-  "Outreach",
+  "IT & website support",
+  "Media / photography",
+  "Community outreach",
 ];
 
 function getFieldErrors(value: unknown): Record<string, string> | undefined {
@@ -46,7 +47,7 @@ function getFieldErrors(value: unknown): Record<string, string> | undefined {
   return Object.keys(fields).length > 0 ? fields : undefined;
 }
 
-export function SubmissionForm({ type }: { type: FormType }) {
+export function SubmissionForm({ type, initialSubject = "" }: { type: FormType; initialSubject?: string }) {
   const [state, setState] = useState<SubmissionState>({ kind: "idle" });
   const submitting = useRef(false);
   const isNewsletter = type === "newsletter";
@@ -111,7 +112,7 @@ export function SubmissionForm({ type }: { type: FormType }) {
         setState({
           kind: "success",
           message:
-            "Thank you. Your submission was saved. No email confirmation or notification is sent.",
+            "Thank you. Your submission has been received. No email confirmation is sent.",
         });
         return;
       }
@@ -227,7 +228,7 @@ export function SubmissionForm({ type }: { type: FormType }) {
           </label>
           <label className={styles.field}>
             <span>Subject <span className={styles.optional}>(optional)</span></span>
-            <input maxLength={200} name="subject" type="text" />
+            <input defaultValue={initialSubject} maxLength={200} name="subject" type="text" />
             {state.kind === "error" && state.fields?.subject && (
               <span className={styles.fieldError}>{state.fields.subject}</span>
             )}

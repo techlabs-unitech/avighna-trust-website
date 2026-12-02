@@ -15,8 +15,4 @@ export type SocialPlatform = "facebook" | "instagram" | "youtube" | "x";
  * Links that start with "http" open in a new tab; "#" stays on the page until replaced.
  */
 export const socialLinks: { platform: SocialPlatform; label: string; href: string }[] = [
-  { platform: "facebook", label: "Facebook", href: "#" },
-  { platform: "instagram", label: "Instagram", href: "#" },
-  { platform: "youtube", label: "YouTube", href: "#" },
-  { platform: "x", label: "X (Twitter)", href: "#" },
 ];

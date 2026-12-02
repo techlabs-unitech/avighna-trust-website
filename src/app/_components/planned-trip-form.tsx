@@ -250,7 +250,7 @@ export function PlannedTripForm() {
             <h4>Payment</h4>
             <p>Online payment is not available yet — no amount has been charged. When it opens, you will be able to pay for this trip here using your reference number.</p>
             <button className={styles.ghost} disabled={!paymentEnabled} onClick={pay} type="button">
-              {paymentEnabled ? "Pay now" : "Pay now (coming soon)"}
+              {paymentEnabled ? "Pay now" : "Online payment unavailable"}
             </button>
           </div>
         </section>

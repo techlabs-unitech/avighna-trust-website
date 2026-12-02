@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import type { Metadata } from "next";
 import {
   ContentPage,
@@ -12,7 +13,15 @@ export const metadata: Metadata = {
     "Write to the Trust office, or visit during temple and office hours.",
 };
 
-export default function ContactPage() {
+type ContactSearchParams = Promise<{ subject?: string | string[] }>;
+
+async function ContactEnquiry({ searchParams }: { searchParams: ContactSearchParams }) {
+  const params = await searchParams;
+  const subject = typeof params.subject === "string" ? params.subject.slice(0, 200) : "";
+  return <SubmissionForm type="contact" initialSubject={subject} />;
+}
+
+export default function ContactPage({ searchParams }: { searchParams: ContactSearchParams }) {
   return (
     <ContentPage
       activePath="/contact"
@@ -31,8 +40,10 @@ export default function ContactPage() {
             { title: "Volunteer registration", description: "Offer your time through the Volunteers page.", note: "Volunteers" },
           ]}
         />
-        <h3 style={{ marginTop: "2rem", marginBottom: "1rem" }}>Send an enquiry</h3>
-        <SubmissionForm type="contact" />
+        <h3 id="enquiry-form" style={{ marginTop: "2rem", marginBottom: "1rem" }}>Send an enquiry</h3>
+        <Suspense fallback={<p>Loading enquiry form...</p>}>
+            <ContactEnquiry searchParams={searchParams} />
+          </Suspense>
       </PageSection>
       <PageSection eyebrow="Pāṭhaśālā" title={<>Admission enquiry</>}>
         <p>

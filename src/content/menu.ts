@@ -45,9 +45,6 @@ export const menu: MenuItem[] = [
       { label: "Guiding Values", sa: "मूल्यानि", href: "/our-story#values" },
       { label: "Guru Smaraṇam", sa: "गुरुस्मरणम्", href: "/our-story#guru-smaranam" },
       { label: "Nara Seva Nārāyaṇa Seva", sa: "नरसेवा नारायणसेवा", href: "/our-story#service" },
-      { label: "Founders", sa: "संस्थापकाः", href: "/our-story#samsthapaka" },
-      { label: "Management", sa: "व्यवस्थापनम्", href: "/our-story#management" },
-      { label: "Recognitions", sa: "मान्यता", href: "/our-story#manyatha" },
     ],
   },
   {

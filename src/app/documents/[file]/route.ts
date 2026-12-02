@@ -28,7 +28,7 @@ export async function GET(request: Request, { params }: { params: Promise<{ file
   // when someone opens the address directly. Browsers that do not send it are let through.
   const dest = request.headers.get("sec-fetch-dest");
   if (dest === "document") {
-    return Response.redirect(new URL("/our-story#manyatha", request.url), 307);
+    return Response.redirect(new URL("/our-story", request.url), 307);
   }
 
   try {

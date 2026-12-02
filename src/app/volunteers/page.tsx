@@ -47,7 +47,7 @@ export default function VolunteerPage() {
         <SubmissionForm type="volunteer" />
         <NotePanel title="Important note">
           <p>
-            Submitting this form tells us of your interest. The Trust office will contact you about suitable opportunities.
+            Submitting this form registers your interest only. It does not confirm a volunteering placement.
           </p>
         </NotePanel>
       </PageSection>

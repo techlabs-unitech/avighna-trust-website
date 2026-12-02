@@ -37,7 +37,7 @@ export function PhotoGallery({ images: all }: { images: GalleryImage[] }) {
   // One group per category, in the Trust's order; categories with no pictures wait for later.
   const groups = GALLERY_CATEGORIES.map((c) => ({ cat: c as string, items: all.filter((i) => i.category === c && inRange(i)) }));
   const shown = groups.filter((g) => g.items.length > 0);
-  const waiting = groups.filter((g) => g.items.length === 0);
+
 
   function reset() {
     setYear("");
@@ -195,7 +195,7 @@ export function PhotoGallery({ images: all }: { images: GalleryImage[] }) {
                       type="button"
                     >
                       {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img alt="" height={120} loading="lazy" src={thumbOf(img)} width={120} />
+                      <img alt={img.description || img.title} height={120} loading="lazy" src={thumbOf(img)} width={120} />
                       {img.kind === "video" && (
                         <span aria-hidden="true" className={styles.play}>
                           ▶
@@ -223,23 +223,6 @@ export function PhotoGallery({ images: all }: { images: GalleryImage[] }) {
             </section>
           );
         })
-      )}
-
-      {/* ---------------- Categories still waiting for their photographs ---------------- */}
-      {!filtered && waiting.length > 0 && (
-        <section aria-labelledby="soon-title" className={styles.soon}>
-          <h2 id="soon-title">More to come</h2>
-          <p className={styles.soonLead}>Photographs for these categories will be added soon.</p>
-          <ul className={styles.soonGrid}>
-            {waiting.map((g) => (
-              <li key={g.cat}>
-                <strong>{g.cat}</strong>
-                {CATEGORY_INFO[g.cat]?.sa && <span lang="sa">{CATEGORY_INFO[g.cat].sa}</span>}
-                <p>{CATEGORY_INFO[g.cat]?.blurb}</p>
-              </li>
-            ))}
-          </ul>
-        </section>
       )}
 
       {/* ---------------- Lightbox ---------------- */}
@@ -278,9 +261,9 @@ export function PhotoGallery({ images: all }: { images: GalleryImage[] }) {
           {count > 1 && (
             <div className={styles.thumbs}>
               {lbImages.map((img, i) => (
-                <button aria-current={i === lightbox.i} aria-label={`Show photo ${i + 1}`} className={styles.thumb} data-thumb={i} key={img.src} onClick={() => setLightbox({ cat: lightbox.cat, i })} type="button">
+                <button aria-current={i === lightbox.i} aria-label={`Show ${img.title}`} className={styles.thumb} data-thumb={i} key={img.src} onClick={() => setLightbox({ cat: lightbox.cat, i })} type="button">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img alt="" loading="lazy" src={thumbOf(img)} />
+                  <img alt={img.description || img.title} loading="lazy" src={thumbOf(img)} />
                 </button>
               ))}
             </div>

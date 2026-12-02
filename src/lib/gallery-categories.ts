@@ -37,10 +37,10 @@ export const CATEGORY_INFO: Record<string, { sa: string; blurb: string }> = {
   "Anna Danam": {
     sa: "अन्नदानम्",
     blurb:
-      "Anna Danam is the gift of food, offered with respect to everyone who comes. Here are provision bags being packed, carried and handed over, and the volunteers whose hands make the seva possible.",
+      "Anna Danam focuses on providing wholesome meals with care and respect. Here are provision bags being packed, carried and handed over, and the volunteers whose hands make the seva possible.",
   },
   "Go Seva": {
-    sa: "गोदानम्",
+    sa: "गोसेवा",
     blurb:
       "Go Seva is the care of Gomata, the cow. These pictures show cows being fed and looked after, with fresh fodder and gentle hands, in the goshala that is part of the life of the Trust.",
   },
@@ -57,7 +57,7 @@ export const CATEGORY_INFO: Record<string, { sa: string; blurb: string }> = {
   "Arogya Danam": {
     sa: "आरोग्यदानम्",
     blurb:
-      "Arogya Danam is the gift of health. These pictures show the Trust standing beside people in need of medical help — with care, with dignity, and with the support of its volunteers.",
+      "Arogya Danam supports medical assistance, healthcare and wellness initiatives. These pictures show the Trust standing beside people in need of medical help — with care, with dignity, and with the support of its volunteers.",
   },
   "Vriddhashrama Danam": {
     sa: "वृद्धाश्रमदानम्",
