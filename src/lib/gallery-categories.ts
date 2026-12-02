@@ -7,7 +7,7 @@
 export const DONATION_CATEGORIES = [
   "Vidya Dhaanam",
   "Anna Dhaanam",
-  "Go Dhaanam",
+  "Go Sevā",
   "Veda Rakshanam",
   "Deva Dhaanam",
   "Arogya Dhaanam",
@@ -39,10 +39,10 @@ export const CATEGORY_INFO: Record<string, { sa: string; blurb: string }> = {
     blurb:
       "Anna Dhaanam is the gift of food, offered with respect to everyone who comes. Here are provision bags being packed, carried and handed over, and the volunteers whose hands make the seva possible.",
   },
-  "Go Dhaanam": {
-    sa: "गोदानम्",
+  "Go Sevā": {
+    sa: "गोसेवा",
     blurb:
-      "Go Dhaanam is the care of Gomata, the cow. These pictures show cows being fed and looked after, with fresh fodder and gentle hands, in the goshala that is part of the life of the Trust.",
+      "Go Sevā is the care of Gomātā, the cow. These pictures show cows being fed and looked after, with fresh fodder and gentle hands, in the goshala that is part of the life of the Trust.",
   },
   "Veda Rakshanam": {
     sa: "वेदरक्षणम्",

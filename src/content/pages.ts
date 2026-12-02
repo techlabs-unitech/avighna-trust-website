@@ -71,7 +71,7 @@ const contactLink = (label = "Write to us"): Block => ({
 const donationMeta = [
   { key: "VIDYADANAM", slug: "vidyadanam", title: "Vidya Dhaanam", sa: "विद्यादानम्", tagline: "The gift of learning", image: "donVidya" as ImageKey },
   { key: "ANNADANAM", slug: "annadanam", title: "Anna Dhaanam", sa: "अन्नदानम्", tagline: "The gift of food", image: "donAnna" as ImageKey },
-  { key: "GO DANAM", slug: "go-danam", title: "Go Dhaanam", sa: "गोदानम्", tagline: "Care for Gomata", image: "donGo" as ImageKey },
+  { key: "GO DANAM", slug: "go-danam", title: "Go Sevā", sa: "गोसेवा", tagline: "Care for Gomātā", image: "donGo" as ImageKey },
   { key: "VEDA RAKSHANAM", slug: "veda-rakshanam", title: "Veda Rakshanam", sa: "वेदरक्षणम्", tagline: "Protecting the Vedas", image: "donVeda" as ImageKey },
   { key: "DEVA DANAM", slug: "deva-danam", title: "Deva Dhaanam", sa: "देवदानम्", tagline: "Offerings to the temple", image: "donDeva" as ImageKey },
   { key: "AROGHYADANAM", slug: "aroghyadanam", title: "Arogya Dhaanam", sa: "आरोग्यदानम्", tagline: "The gift of health", image: "donArogya" as ImageKey },

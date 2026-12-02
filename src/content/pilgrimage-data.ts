@@ -236,7 +236,7 @@ export const pilgrimageDirections: PilgrimageDirection[] = [
         slug: "nepal",
         title: "Nepal",
         sa: "नेपालम्",
-        text: "The Himalayan kingdom of Paśupatinātha, Muktinātha and Janakpur.",
+        text: "The Himalayan nation of Paśupatinātha, Muktinātha and Janakpur.",
         centres: ["Paśupatinātha Temple, Kathmandu", "Muktinātha", "Jānakī Mandir, Janakpur"],
       },
       {

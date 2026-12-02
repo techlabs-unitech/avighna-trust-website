@@ -153,7 +153,7 @@ export const menu: MenuItem[] = [
     links: [
       { label: "Vidya Dhaanam", sa: "विद्यादानम्", href: "/donation/vidyadanam" },
       { label: "Anna Dhaanam", sa: "अन्नदानम्", href: "/donation/annadanam" },
-      { label: "Go Dhaanam", sa: "गोदानम्", href: "/donation/go-danam" },
+      { label: "Go Sevā", sa: "गोसेवा", href: "/donation/go-danam" },
       { label: "Veda Rakshanam", sa: "वेदरक्षणम्", href: "/donation/veda-rakshanam" },
       { label: "Deva Dhaanam", sa: "देवदानम्", href: "/donation/deva-danam" },
       { label: "Arogya Dhaanam", sa: "आरोग्यदानम्", href: "/donation/aroghyadanam" },
