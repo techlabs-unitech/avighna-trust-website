@@ -326,7 +326,7 @@ export const images = {
     "Madurai Meenakshi temple 2 · Kumar Appaiah · Wikimedia Commons",
     "50% 30%",
   ),
-  /** Donation slide — a decorated cow, for Go Seva and the seva of giving. */
+  /** Donation slide — a decorated cow, for Go Sevā and the seva of giving. */
   gomata: make(
     "Mysore, painted cow (9902663093).jpg",
     "A cow decorated with colour and flowers for the Sankranti festival in Mysore",
@@ -357,7 +357,7 @@ export const images = {
    * A file you put at /public/images/donation/<name>.jpg is used first; the illustration beside it is the fallback. ───────── */
   donVidya: make(["/testimonials/images/vidya-dhaanam-2026-06-03-01.jpg"], "Vidya Danam donation activity", "विद्या", "Avighna Trust event gallery", "50% 15%"),
   donAnna: make(["/testimonials/images/anna-dhaanam-01-provision-bags-ready.jpeg"], "Provision bags prepared for Anna Danam distribution", "अन्न", "Avighna Trust event gallery", "50% 50%"),
-  donGo: make(["/testimonials/images/go-dhaanam-2026-09-03.jpg"], "Cattle care during a Go Seva activity", "गो", "Avighna Trust event gallery", "50% 35%"),
+  donGo: make(["/testimonials/images/go-dhaanam-2026-09-03.jpg"], "Cattle care during a Go Sevā activity", "गो", "Avighna Trust event gallery", "50% 35%"),
   donVeda: make(["/images/donation/veda-rakshanam.jpg"], "The Vedas and the sacred syllable Om — Veda Rakshanam", "वेद", "Avighna Trust website", "50% 50%"),
   donDeva: make(["/images/donation/deva-danam.jpg"], "A golden temple gateway with an offering hand — Deva Danam", "देव", "Avighna Trust website", "50% 45%"),
   donArogya: make(["/testimonials/images/arogya-dhaanam-2026-08-07-01.jpg"], "Arogya Danam support activity", "आरोग्य", "Avighna Trust event gallery", "50% 15%"),

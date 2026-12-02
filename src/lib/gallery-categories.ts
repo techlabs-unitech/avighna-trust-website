@@ -42,7 +42,7 @@ export const CATEGORY_INFO: Record<string, { sa: string; blurb: string }> = {
   "Go Seva": {
     sa: "गोसेवा",
     blurb:
-      "Go Seva is the care of Gomata, the cow. These pictures show cows being fed and looked after, with fresh fodder and gentle hands, in the goshala that is part of the life of the Trust.",
+      "Go Sevā is the care of Gomātā, the cow. These pictures show cows being fed and looked after, with fresh fodder and gentle hands, in the goshala that is part of the life of the Trust.",
   },
   "Veda Rakshanam": {
     sa: "वेदरक्षणम्",
