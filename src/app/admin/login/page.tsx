@@ -1,35 +1,85 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
+import { Suspense } from "react";
+import { loginAdmin } from "../actions";
+import styles from "../admin.module.css";
 
 export const metadata: Metadata = {
-  title: "Admin Access | Avighna Foundation",
-  description:
-    "Administrative sign-in guidance for the Avighna Trust Supabase setup. This environment requires configured credentials before live authentication is enabled.",
+  title: "Admin Login | Avighna Foundation",
+  robots: { index: false, follow: false },
 };
 
-export default function AdminLoginPage() {
+type SearchParams = Promise<{ error?: string }>;
+
+async function LoginForm({
+  searchParams,
+}: {
+  searchParams: SearchParams;
+}) {
+  const { error } = await searchParams;
+
+  const messages: Record<string, string> = {
+    missing: "Please enter your email and password.",
+    invalid: "Invalid email or password.",
+    forbidden: "You are not authorised to access this dashboard.",
+    config: "Authentication service is unavailable.",
+  };
+
   return (
-    <main style={{ padding: "2rem", maxWidth: 760, margin: "0 auto", lineHeight: 1.7 }}>
-      <h1>Administrator access</h1>
-      <p>
-        Live admin authentication is not active until the Supabase project is
-        configured with valid environment variables and the database schema is
-        applied.
-      </p>
-      <p>
-        The production flow should use Supabase Auth, then create a user in the
-        Supabase dashboard and insert the corresponding record into the
-        <strong> admin_profiles</strong> table with the role set to <strong>admin</strong>.
-      </p>
-      <p>
-        Do not hardcode credentials, grant admin roles from the browser, or rely
-        on client-side route checks for authorization. All access decisions must
-        be enforced on the server with Supabase Auth and database policies.
-      </p>
-      <p>
-        Once credentials are configured, the first admin can be created securely
-        from the Supabase dashboard or by a server-side setup script run with the
-        service role key.
-      </p>
+    <form action={loginAdmin} className={styles.loginForm}>
+      {error && (
+        <div role="alert" className={styles.error}>
+          {messages[error] || "Unable to sign in."}
+        </div>
+      )}
+
+      <label htmlFor="email">Email address</label>
+      <input
+        id="email"
+        name="email"
+        type="email"
+        placeholder="Enter administrator email"
+        autoComplete="username"
+        required
+      />
+
+      <label htmlFor="password">Password</label>
+      <input
+        id="password"
+        name="password"
+        type="password"
+        placeholder="Enter password"
+        autoComplete="current-password"
+        required
+      />
+
+      <button type="submit">Sign in to dashboard</button>
+    </form>
+  );
+}
+
+export default function AdminLoginPage({
+  searchParams,
+}: {
+  searchParams: SearchParams;
+}) {
+  return (
+    <main className={styles.loginPage}>
+      <section className={styles.loginCard}>
+        <div className={styles.brand}>AVIGHNA FOUNDATION</div>
+        <div className={styles.eyebrow}>ADMINISTRATION PORTAL</div>
+        <h1>Welcome back</h1>
+        <p>Sign in to manage the Avighna Trust website.</p>
+
+        <Suspense fallback={<p>Loading sign-in form...</p>}>
+          <LoginForm searchParams={searchParams} />
+        </Suspense>
+
+        <div className={styles.securityNote}>
+          Restricted access - authorised administrators only.
+        </div>
+
+        <a href="/">Return to website</a>
+      </section>
     </main>
   );
 }
