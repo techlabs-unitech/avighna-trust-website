@@ -7,7 +7,7 @@ import { Hero } from "./_components/hero";
 import { PilgrimageChooser } from "./_components/pilgrimage-chooser";
 import { GaneshaEmblem } from "./_components/ganesha-emblem";
 import { Photo } from "./_components/photo";
-import { Mandala } from "./_components/ornaments";
+import { LotusDivider, Mandala } from "./_components/ornaments";
 import { OmDivider, OmEmblem } from "./_components/om-emblem";
 import { donationCategories, ritualCards } from "@/content/pages";
 import type { ImageKey } from "@/content/images";
@@ -120,7 +120,7 @@ export default function Home() {
               </span>
             </p>
             <h2 id="welcome-title">Timeless Wisdom, Selfless Service, Soulful Living</h2>
-            <OmDivider className={styles.divider} />
+            <LotusDivider className={styles.divider} />
           </header>
 
           {/* Vision · Mission · Guiding Values — names only; each opens a short line and links to the full text */}
