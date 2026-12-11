@@ -8,7 +8,7 @@ import { PilgrimageChooser } from "./_components/pilgrimage-chooser";
 import { GaneshaEmblem } from "./_components/ganesha-emblem";
 import { Photo } from "./_components/photo";
 import { LotusDivider, Mandala } from "./_components/ornaments";
-import { OmDivider, OmEmblem } from "./_components/om-emblem";
+import { OmEmblem } from "./_components/om-emblem";
 import { donationCategories, ritualCards } from "@/content/pages";
 import type { ImageKey } from "@/content/images";
 import styles from "./page.module.css";
@@ -30,7 +30,7 @@ function Head({ en, sa, title, intro, light }: { en: string; sa: string; title: 
         </span>
       </p>
       <h2>{title}</h2>
-      <OmDivider className={styles.divider} />
+      <LotusDivider className={styles.divider} />
       {intro && <p className={styles.intro}>{intro}</p>}
     </header>
   );
@@ -179,7 +179,7 @@ export default function Home() {
                 </span>
               </p>
               <h2>The home of spiritual knowledge and the Vedas</h2>
-              <OmDivider className={styles.dividerLeft} />
+              <LotusDivider className={styles.dividerLeft} />
               <p className={styles.lede}>A residential gurukulam where students live with their Gurus in the ancient Guru–Shishya Parampara.</p>
               <Link className={styles.btn} href="/Indian-school">
                 Visit the Pathashala
@@ -200,7 +200,7 @@ export default function Home() {
                 </span>
               </p>
               <h2>A life of dignity, reflection and purpose</h2>
-              <OmDivider className={styles.dividerLeft} />
+              <LotusDivider className={styles.dividerLeft} />
               <p className={styles.lede}>{sheet.vana.overview}</p>
               <Link className={styles.btn} href="/senior-living">
                 Explore Senior Living
